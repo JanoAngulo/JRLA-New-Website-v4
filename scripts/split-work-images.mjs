@@ -28,6 +28,7 @@ const PROJECTS = [
   ['discord-theme-maker', 'discord-theme-maker'],
   ['coreproc-website', 'coreproc-website'],
   ['boo-cybersecurity', 'boo-cybersecurity'],
+  ['shawnys-fitness', 'shawnys-fitness'],
   ['lydias-ds', 'lydias-style-guide'],
   ['kappartner', 'kappartner'],
   ['vibeteams', 'vibeteams'],

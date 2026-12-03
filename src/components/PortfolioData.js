@@ -87,6 +87,12 @@ import sideBoo from '@/assets/img/works/content/boo-cybersecurity-side-img.webp'
 import boo1 from '@/assets/img/works/content/boo-cybersecurity-part1.webp'
 import boo2 from '@/assets/img/works/content/boo-cybersecurity-part2.webp'
 
+// Shawny's Fitness
+import squareShawnys from '@/assets/img/works/squares/square-shawnys-fitness.webp'
+import sideShawnys from '@/assets/img/works/content/shawnys-fitness-side-img.webp'
+import shawnys1 from '@/assets/img/works/content/shawnys-fitness-part1.webp'
+import shawnys2 from '@/assets/img/works/content/shawnys-fitness-part2.webp'
+
 // Features
 import frontend from '@/assets/img/features/avatars/frontend.png'
 import uiux from '@/assets/img/features/avatars/uiux.png'
@@ -302,6 +308,32 @@ export default {
         imgBackground: '',
         btnText: 'View Website',
         link: 'https://boo-cybersecurity.vercel.app/'
+      },
+
+      {
+        work: 'uiux',
+        id: 'Shawnys-Fitness',
+        category: 'design',
+        // Meta-block text #e8ebf0 on #1E1E1E is 13.95:1 — well clear of AA.
+        color: 'bg-[#1E1E1E]',
+        border: 'border-[#90FF02]',
+        thumbnail: squareShawnys,
+        title: `Shawny's Fitness`,
+        role: 'Design & Develop',
+        // No Tailwind utilities in any template; the design system is hand-written CSS.
+        tools: 'Nuxt 4 & CSS',
+        year: '2026',
+        type: 'Website & Dashboard',
+        projectType: 'Spec Build',
+        status: 'Live Demo',
+        imgSide: sideShawnys,
+        imgContent1: shawnys1,
+        imgContent2: shawnys2,
+        imgBackground: '',
+        // Links to /login, not the root: the public header has no route to the
+        // dashboard, which is the whole point of the case study.
+        btnText: 'Open the Member Dashboard',
+        link: 'https://shawnys-fitness-website.vercel.app/login'
       },
 
       {
