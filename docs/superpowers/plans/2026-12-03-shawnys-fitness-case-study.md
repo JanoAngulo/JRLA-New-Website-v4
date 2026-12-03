@@ -283,8 +283,12 @@ git commit -m "feat(works): add Shawny's Fitness case study board, part 1"
 - Section 04 — Auth: the `AuthShell` layout (`layout: false`), login and signup. Caption says any filled form pushes to `/dashboard`; there is no session.
 - Section 05 — Dashboard shell and Overview: the `dashboard` layout, `robots: noindex`, membership dates, payment status, editable profile.
 - Section 06 — Exercise Library: 18 exercises from `app/utils/exercises.ts`, 6 muscle groups, 5 equipment types, the detail modal. Include the filtered state and the open modal — a static shot of a closed list says nothing.
+
+  **Correction:** the filters are two `<select>` dropdowns plus a text search, not chips. There is a live `.lib-count` ("18 exercises") that updates with the filter — worth a frame, since it shows the filtering is real. The modal is `Teleport`ed to `body`, so it is not inside the section element and must be screenshotted separately.
 - Section 07 — Routine Builder: add from library, sets/reps/weight, kg↔lb toggle. Show the toggle in both units.
-- Section 08 — Progress: log a lift, read history. Caption says charts are not built.
+- Section 08 — Progress: the weekly volume chart, the log form, the personal-bests table.
+
+  **Correction to the README, verified in `app/pages/dashboard.vue`:** a chart *does* render — six CSS bars, W1–W6, 4200→6050 — but `weeks` is a static `const` at line 72 and `addLog()` only `unshift`s a row onto the table. So logging a set moves the table and never the chart, and "+44% in 6 weeks" is hardcoded. The README's flat "Progress charts — not built" is wrong; the board says the accurate thing instead: *the chart renders from seeded constants and does not respond to logged sets.* This is the section's "known flaw written up as a next pass".
 - Section 09 — Error page, the phone set, and accessibility: `lang="en"`, labelled inputs with `autocomplete`, `aria-label` on icon-only buttons, 2px lime `:focus-visible` ring at 3px offset, `NuxtRouteAnnouncer`, `prefers-reduced-motion` honoured by loader, marquee, reveal and transitions. Then one named flaw as a next pass, per the house guide: `--color-faint: #5A5A5A` on `#1E1E1E` is 2.42:1, under AA for text; `--color-muted: #8C8C8C` clears it at 4.96:1. Recompute both before writing them.
 
 - [ ] **Step 2: Build the build-notes grid**
