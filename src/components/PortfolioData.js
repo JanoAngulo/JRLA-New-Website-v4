@@ -1,5 +1,4 @@
 import coreProc from '@/assets/img/portfolio/CoreProc-Clone.webp'
-import booCyberSec from '@/assets/img/portfolio/BooCyberSecurity.webp'
 import netflix from '@/assets/img/portfolio/netflix.webp'
 import plants from '@/assets/img/portfolio/plants.webp'
 import sodaCans from '@/assets/img/portfolio/sodaCans.webp'
@@ -81,6 +80,12 @@ import squareByahe from '@/assets/img/works/squares/square-byahe.webp'
 import sideByahe from '@/assets/img/works/content/byahe-side-img.webp'
 import byahe1 from '@/assets/img/works/content/byahe-part1.webp'
 import byahe2 from '@/assets/img/works/content/byahe-part2.webp'
+
+// BOO Cyber Security
+import squareBoo from '@/assets/img/works/squares/square-boo-cybersecurity.webp'
+import sideBoo from '@/assets/img/works/content/boo-cybersecurity-side-img.webp'
+import boo1 from '@/assets/img/works/content/boo-cybersecurity-part1.webp'
+import boo2 from '@/assets/img/works/content/boo-cybersecurity-part2.webp'
 
 // Features
 import frontend from '@/assets/img/features/avatars/frontend.png'
@@ -279,6 +284,28 @@ export default {
 
       {
         work: 'uiux',
+        id: 'Boo-Cyber-Security',
+        category: 'design',
+        color: 'bg-[#060B18]',
+        border: 'border-[#e2b331]',
+        thumbnail: squareBoo,
+        title: `BOO Cyber Security`,
+        role: 'Design & Develop',
+        tools: 'Figma, React & Tailwind',
+        year: '2026',
+        type: 'Website',
+        projectType: 'Concept Brand',
+        status: 'Live Demo',
+        imgSide: sideBoo,
+        imgContent1: boo1,
+        imgContent2: boo2,
+        imgBackground: '',
+        btnText: 'View Website',
+        link: 'https://boo-cybersecurity.vercel.app/'
+      },
+
+      {
+        work: 'uiux',
         id: 'Lydias-Lechon',
         category: 'design',
         // Brand green #018441 gives light text only 4.01:1; one step deeper clears AA (4.88:1).
@@ -404,20 +431,6 @@ export default {
         imgBackground: '',
         btnText: 'View Website',
         link: 'https://p4i0bit7.echoui.app/discord-theme-maker.html'
-      },
-
-      {
-        work: 'website',
-        thumbnail: booCyberSec,
-        feature: 'website',
-        role: 'Front-end',
-        title: 'Boo Cyber Security',
-        border: 'border-white',
-        btnText: 'View Website',
-        description:
-          'The project design was made using Figma, I decided to use Ghosts as my sort of mascots because, in cyber security the company is protecting you even though you cannot see it physically. In a way where ghosts does the same thing like float or just be there watching you.\n\nMy approach to this is quite playful where ghosts follows you to showcase that Boo Cyber Security is tracking you in order to protect you from malwares or any cyber attacks in general. \n\nThis project is done using Figma, ReactJs and TailwindCss.',
-        link: 'https://boo-cybersecurity.vercel.app/',
-        tools: [figma, html, js, css, reactjs, tailwind]
       },
 
       // {
