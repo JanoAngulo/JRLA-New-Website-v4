@@ -5,7 +5,7 @@
 **Front-end development · UI/UX design · video editing · vector art.**
 An editorial issue that scrolls sideways — precise, technical, tactile.
 
-[Live →](https://jrla1219.web.app/) &nbsp;·&nbsp; [Design system](./DESIGN.md) &nbsp;·&nbsp; [Product context](./PRODUCT.md) &nbsp;·&nbsp; [Contact](mailto:Angulo.johnrussel.l.7814@gmail.com)
+[Live →](https://jrla1219.web.app/) &nbsp;·&nbsp; [Design system](./DESIGN.md) &nbsp;·&nbsp; [Product context](./PRODUCT.md) &nbsp;·&nbsp; [Case study images](./CASE-STUDY-IMAGES.md) &nbsp;·&nbsp; [Contact](mailto:Angulo.johnrussel.l.7814@gmail.com)
 
 ![Vue](https://img.shields.io/badge/Vue-3-42b883?style=flat-square&labelColor=18181b)
 ![Vite](https://img.shields.io/badge/Vite-8-646cff?style=flat-square&labelColor=18181b)
@@ -29,7 +29,7 @@ Theme cycles **system → light → dark**, persisted, and applied before first 
 - ☀️ Light — **`#ff3656`** Signal Red
 - 🌙 Dark — **`#ffca26`** Filament Yellow
 
-The full visual language — palette, type scale, motion tokens, component contracts, named rules — lives in **[DESIGN.md](./DESIGN.md)**. It is normative: the code follows the doc. Product truth (who this is for, what counts as success) lives in **[PRODUCT.md](./PRODUCT.md)**.
+The full visual language — palette, type scale, motion tokens, component contracts, named rules — lives in **[DESIGN.md](./DESIGN.md)**. It is normative: the code follows the doc. Product truth (who this is for, what counts as success) lives in **[PRODUCT.md](./PRODUCT.md)**. How a new case study's four images get made — thumbnail, side collage, and the two tall boards — lives in **[CASE-STUDY-IMAGES.md](./CASE-STUDY-IMAGES.md)**.
 
 ---
 
