@@ -87,6 +87,12 @@ import sideBoo from '@/assets/img/works/content/boo-cybersecurity-side-img.webp'
 import boo1 from '@/assets/img/works/content/boo-cybersecurity-part1.webp'
 import boo2 from '@/assets/img/works/content/boo-cybersecurity-part2.webp'
 
+// Shawny's Fitness
+import squareShawnys from '@/assets/img/works/squares/square-shawnys-fitness.webp'
+import sideShawnys from '@/assets/img/works/content/shawnys-fitness-side-img.webp'
+import shawnys1 from '@/assets/img/works/content/shawnys-fitness-part1.webp'
+import shawnys2 from '@/assets/img/works/content/shawnys-fitness-part2.webp'
+
 // Features
 import frontend from '@/assets/img/features/avatars/frontend.png'
 import uiux from '@/assets/img/features/avatars/uiux.png'
@@ -262,50 +268,6 @@ export default {
 
       {
         work: 'uiux',
-        id: 'Byahe',
-        category: 'design',
-        color: 'bg-[#13205C]',
-        border: 'border-[#FFC93C]',
-        thumbnail: squareByahe,
-        title: `BYAHE`,
-        role: 'Design & Develop',
-        tools: 'WordPress & Tailwind',
-        year: '2026',
-        type: 'Website',
-        projectType: 'WordPress Theme & Plugin',
-        status: 'Live Demo',
-        imgSide: sideByahe,
-        imgContent1: byahe1,
-        imgContent2: byahe2,
-        imgBackground: '',
-        btnText: 'Open Live Demo',
-        link: 'https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/JanoAngulo/byahe-wordpress/main/blueprint.json'
-      },
-
-      {
-        work: 'uiux',
-        id: 'Boo-Cyber-Security',
-        category: 'design',
-        color: 'bg-[#060B18]',
-        border: 'border-[#e2b331]',
-        thumbnail: squareBoo,
-        title: `BOO Cyber Security`,
-        role: 'Design & Develop',
-        tools: 'Figma, React & Tailwind',
-        year: '2026',
-        type: 'Website',
-        projectType: 'Concept Brand',
-        status: 'Live Demo',
-        imgSide: sideBoo,
-        imgContent1: boo1,
-        imgContent2: boo2,
-        imgBackground: '',
-        btnText: 'View Website',
-        link: 'https://boo-cybersecurity.vercel.app/'
-      },
-
-      {
-        work: 'uiux',
         id: 'Lydias-Lechon',
         category: 'design',
         // Brand green #018441 gives light text only 4.01:1; one step deeper clears AA (4.88:1).
@@ -353,6 +315,28 @@ export default {
 
       {
         work: 'uiux',
+        id: 'Byahe',
+        category: 'design',
+        color: 'bg-[#13205C]',
+        border: 'border-[#FFC93C]',
+        thumbnail: squareByahe,
+        title: `BYAHE`,
+        role: 'Design & Develop',
+        tools: 'WordPress & Tailwind',
+        year: '2026',
+        type: 'Website',
+        projectType: 'WordPress Theme & Plugin',
+        status: 'Live Demo',
+        imgSide: sideByahe,
+        imgContent1: byahe1,
+        imgContent2: byahe2,
+        imgBackground: '',
+        btnText: 'Open Live Demo',
+        link: 'https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/JanoAngulo/byahe-wordpress/main/blueprint.json'
+      },
+
+      {
+        work: 'uiux',
         id: 'CoreProcRevamp',
         category: 'design',
         color: 'bg-[#111124]',
@@ -374,17 +358,25 @@ export default {
       },
 
       {
-        work: 'website',
-        thumbnail: coreProc,
-        feature: 'website',
-        role: 'Front-end',
-        title: 'CoreProc, Inc.',
-        border: 'border-[#f5b647]',
+        work: 'uiux',
+        id: 'Boo-Cyber-Security',
+        category: 'design',
+        color: 'bg-[#060B18]',
+        border: 'border-[#e2b331]',
+        thumbnail: squareBoo,
+        title: `BOO Cyber Security`,
+        role: 'Design & Develop',
+        tools: 'Figma, React & Tailwind',
+        year: '2026',
+        type: 'Website',
+        projectType: 'Concept Brand',
+        status: 'Live Demo',
+        imgSide: sideBoo,
+        imgContent1: boo1,
+        imgContent2: boo2,
+        imgBackground: '',
         btnText: 'View Website',
-        description:
-          'The project was inspired by the Company that I am working CoreProc, Inc. This is an approach to clone and redesign the landing page of our main website. Some of the assets that are included here are gathered in the CoreProc website, but the redesign was fixed and manipulated in Adobe XD.',
-        link: 'https://coreproc-clone.web.app/',
-        tools: [xd, illustrator, html, js, css, nextjs, tailwind]
+        link: 'https://boo-cybersecurity.vercel.app/'
       },
 
       {
@@ -410,6 +402,31 @@ export default {
         btnText: 'View Prototype',
         link: 'https://www.figma.com/proto/xWVbyE7m9NXe2y8Gh3CCOL/Kappartner-App-UI---Figma?page-id=0%3A1&node-id=1-7397&viewport=-5106%2C-635%2C0.45&t=1fhlNDJ70yY7q2YF-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=1%3A7397&show-proto-sidebar=1'
       },
+      {
+        work: 'uiux',
+        id: 'Shawnys-Fitness',
+        category: 'design',
+        // Meta-block text #e8ebf0 on #1E1E1E is 13.95:1 — well clear of AA.
+        color: 'bg-[#1E1E1E]',
+        border: 'border-[#90FF02]',
+        thumbnail: squareShawnys,
+        title: `Shawny's Fitness`,
+        role: 'Design & Develop',
+        // No Tailwind utilities in any template; the design system is hand-written CSS.
+        tools: 'Nuxt 4 & CSS',
+        year: '2026',
+        type: 'Website & Dashboard',
+        projectType: 'Spec Build',
+        status: 'Live Demo',
+        imgSide: sideShawnys,
+        imgContent1: shawnys1,
+        imgContent2: shawnys2,
+        imgBackground: '',
+        // Links to /dashboard, not the root: the public header has no route to the
+        // dashboard, which is the whole point of the case study.
+        btnText: 'Open the Member Dashboard',
+        link: 'https://shawnys-fitness-website.vercel.app/dashboard'
+      },
 
       {
         work: 'uiux',
@@ -431,6 +448,20 @@ export default {
         imgBackground: '',
         btnText: 'View Website',
         link: 'https://p4i0bit7.echoui.app/discord-theme-maker.html'
+      },
+
+      {
+        work: 'website',
+        thumbnail: coreProc,
+        feature: 'website',
+        role: 'Front-end',
+        title: 'CoreProc, Inc.',
+        border: 'border-[#f5b647]',
+        btnText: 'View Website',
+        description:
+          'The project was inspired by the Company that I am working CoreProc, Inc. This is an approach to clone and redesign the landing page of our main website. Some of the assets that are included here are gathered in the CoreProc website, but the redesign was fixed and manipulated in Adobe XD.',
+        link: 'https://coreproc-clone.web.app/',
+        tools: [xd, illustrator, html, js, css, nextjs, tailwind]
       },
 
       // {
