@@ -29,3 +29,6 @@ coverage
 
 # Local-only assets
 assets-local
+
+# Firebase deploy cache
+.firebase
