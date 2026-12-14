@@ -31,6 +31,7 @@ const PROJECTS = [
   ['shawnys-fitness', 'shawnys-fitness'],
   ['lydias-ds', 'lydias-style-guide'],
   ['kappartner', 'kappartner'],
+  ['vibeteams-whos-talking', 'vibeteams-whos-talking'],
   ['vibeteams', 'vibeteams'],
   ['marlboro', 'marlboro'],
   ['lydias', 'lydias-lechon'],

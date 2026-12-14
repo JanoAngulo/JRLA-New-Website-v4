@@ -63,6 +63,12 @@ import contentVibeteams1 from '@/assets/img/works/content/vibeteamsPart1.webp'
 import contentVibeteams2 from '@/assets/img/works/content/vibeteamsPart2.webp'
 import bgVibeteams from '@/assets/img/works/content/vibeteamsbg.webp'
 
+// Vibeteams — Who's Talking? (case study)
+import squareVibeteamsWhosTalking from '@/assets/img/works/squares/square-vibeteams-whos-talking.webp'
+import sideVibeteamsWhosTalking from '@/assets/img/works/content/vibeteams-whos-talking-side-img.webp'
+import vibeteamsWhosTalking1 from '@/assets/img/works/content/vibeteams-whos-talking-part1.webp'
+import vibeteamsWhosTalking2 from '@/assets/img/works/content/vibeteams-whos-talking-part2.webp'
+
 // Marlboro
 import squareMarlboro from '@/assets/img/works/squares/square-marlboro.webp'
 import sideMarlboro from '@/assets/img/works/content/marlboro-side.webp'
@@ -240,6 +246,28 @@ export default {
         imgContent1: contentVibeteams1,
         imgContent2: contentVibeteams2,
         imgBackground: bgVibeteams,
+        btnText: 'View Website',
+        link: 'https://vibeteams.ai/'
+      },
+
+      {
+        work: 'uiux',
+        id: 'Vibeteams-Whos-Talking',
+        category: 'design',
+        color: 'bg-[#1E0025]',
+        border: 'border-[#E796FA]',
+        thumbnail: squareVibeteamsWhosTalking,
+        title: `VibeTeams — Who's Talking?`,
+        role: 'Design & Develop',
+        tools: 'Figma, Vue & Tailwind',
+        year: '2025–2026',
+        type: 'Web App',
+        projectType: 'Case Study',
+        status: 'Shipped',
+        imgSide: sideVibeteamsWhosTalking,
+        imgContent1: vibeteamsWhosTalking1,
+        imgContent2: vibeteamsWhosTalking2,
+        imgBackground: '',
         btnText: 'View Website',
         link: 'https://vibeteams.ai/'
       },

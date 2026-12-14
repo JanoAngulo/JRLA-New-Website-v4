@@ -24,6 +24,7 @@ The site at https://jrla1219.web.app/ is a single-page Vue app with five panels:
 
 - [Marlboro](https://marlboro.ph): design and development
 - [Vibeteams AI](https://vibeteams.ai/): design and development
+- [VibeTeams — Who's Talking?](https://vibeteams.ai/): featured case study — designing and building agent and team identity for multi-agent AI chat (VIB-91, VIB-247)
 - [Masters Flying School](https://masters-flying-school.vercel.app): website design
 - [BYAHE](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/JanoAngulo/byahe-wordpress/main/blueprint.json): WordPress site, runs in WordPress Playground
 - [BOO Cyber Security](https://boo-cybersecurity.vercel.app/): concept cybersecurity brand, designed in Figma and built with React and Tailwind CSS
