@@ -76,9 +76,9 @@ Each item was checked off in the design file before the build started.
 
 **One colour per agent — chosen by the user.** Each agent's colour comes from its own settings, so the person who builds the team decides how it looks. The colour is used three ways: a filled avatar, a soft tint behind the message (10% opacity, so text stays readable on the dark theme), and a coloured border preview on the agent's edit page so users see the result while choosing.
 
-**Initials, not a generic icon.** Avatars show the agent's initials. Colour gets noticed first; initials confirm who it is — and still work for anyone who can't tell two colours apart.
+**A letter, not a generic logo.** Each agent's avatar shows the first letter of its name. Colour gets noticed first; the letter confirms who it is — and still works for anyone who can't tell two colours apart.
 
-**Bold names.** The agent's name moved from small grey text to bold, so scanning down a thread reads like a list of speakers.
+**Stronger names.** The agent's name moved from small grey text to white semibold, so scanning down a thread reads like a list of speakers.
 
 **DIVA stays on brand.** DIVA, the assistant that guides users, keeps the VibeTeams logo and brand mauve. It's a different kind of voice from the agents a user builds, and it should look like part of the product, not like another team member.
 
@@ -90,9 +90,9 @@ Each item was checked off in the design file before the build started.
 - When the sidebar collapses, the avatar alone identifies the team (requirements 3 and 4).
 - Individual-agent chats and Team Creator chats keep their own type icons, so the three kinds of chat stay distinct.
 
-**One identity everywhere.** The same initials-in-colour badge is used on team cards, the chat header, and a live preview on the Edit Team page, so a team looks the same wherever it appears.
+**One identity everywhere.** The same initials-in-colour badge appears in the chat header and as a live preview on the Edit Team page, and team cards take the team's colour as a tint and border — so a team looks the same wherever it appears.
 
-> **[Visual]** Annotated close-up of one chat bubble: avatar, bold name, tinted bubble.
+> **[Visual]** Annotated close-up of one chat bubble: letter avatar, semibold name, tinted bubble.
 > **[Visual]** Annotated close-up of one chat-list row: team badge, title, team-name line.
 > **[Visual]** Edge cases: long team name, team without a colour, collapsed sidebar.
 
@@ -110,11 +110,11 @@ What changed for users:
 - A multi-agent thread now reads as a **conversation between distinct specialists**, not one long voice. Users can follow who said what — the core of what VibeTeams offers.
 - Users can **find the right chat by team** straight from the sidebar, without opening chats to check.
 - The design was **built against every requirement written for it**, including not relying on colour alone.
-- The team badge became **one consistent pattern** used across the chat list, team cards, chat header and team settings.
+- The team's colour and badge became **one consistent pattern** across the chat list, chat header, team settings and team cards.
 
 **What I'd fix next.** Two gaps are still in the shipped version:
 
-- **White initials on user-chosen colours.** Avatars always use white text, but the colour is whatever the user picks. On the default brand mauve (`#C979DC`) white text is 2.90:1, and on a light green like `#7EFB77` it drops to 1.32:1 — both under the 4.5:1 that WCAG AA asks for. The fix is to pick black or white text automatically from the background's luminance, or to darken the avatar fill while keeping the user's colour for the tint.
+- **White letters on user-chosen colours.** Agent avatars and team badges always use white text, but the colour is whatever the user picks. On the default brand mauve (`#C979DC`) white text is 2.90:1, and on a light green like `#7EFB77` it drops to 1.32:1 — both under the 4.5:1 that WCAG AA asks for. The fix is to pick black or white text automatically from the background's luminance, or to darken the avatar fill while keeping the user's colour for the tint.
 - **Long team names on the second line.** The badge copes with long names, but the team-name line under the chat title doesn't truncate, so a very long name wraps. One `truncate` class closes it.
 
 **What I took from it:** the best reference for a new kind of product is not always the products it looks like. VibeTeams looks like an AI chat tool, but its problem was a group chat problem — and seeing that is what led to the answer.
