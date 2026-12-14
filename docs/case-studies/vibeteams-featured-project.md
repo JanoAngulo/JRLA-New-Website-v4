@@ -37,7 +37,7 @@ I worked on VibeTeams at CoreProc as the product's UI/UX designer and one of its
 - **Agent identity in chat** — research, design, and front-end build, on my own.
 - **Team identity in the chat list** — research, the design and its requirements in Figma, and the build together with a teammate, including the back-end change that sends each chat's team name and colour to the interface.
 
-> **[Visual]** A compact strip of the wider work: landing page, Team Creator, Teams, Billing — small thumbnails, captioned "Also designed & built".
+> **[Visual]** A compact strip of the wider work: landing page, Team Creator, Teams, Billing — small thumbnails, captioned "Also designed in Figma".
 
 ---
 
@@ -65,7 +65,7 @@ I adapted those two patterns for agents and teams.
 7. Handles long team names gracefully.
 8. Works for both existing and newly created chats.
 
-Each item was checked off in the design file before the build started.
+Every item is checked off in the design file.
 
 > **[Visual]** The three-step journey as a row: ChatGPT/Claude/Gemini (one voice) → Discord (many voices, many servers) → VibeTeams.
 > **[Visual]** The Figma "AI Team Chat List" board with its requirements list.
