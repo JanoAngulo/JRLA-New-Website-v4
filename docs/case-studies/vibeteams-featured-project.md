@@ -28,7 +28,7 @@ The product's core value is *multiple perspectives*. The interface was flattenin
 
 ## 02 — My Contribution
 
-I worked on VibeTeams at CoreProc as the product's UI/UX designer and one of its main front-end developers, in a team of eight contributors.
+I worked on VibeTeams at CoreProc as the product's UI/UX designer and one of its main front-end developers, in a team of nine contributors.
 
 **Across the product**, I designed the screens in Figma — landing page, sign-up, Team Creator, Teams, team chat, billing, settings, email templates, and their mobile and edge-case states — and built much of the front-end in Vue: the landing page, the app's fonts and theme, a shared set of buttons that replaced one-off styles across the app, a large code restructure, and UI improvements across several sprints. Between October 2025 and January 2026 I contributed more than 200 commits across 20 tickets.
 
@@ -54,7 +54,7 @@ I worked on VibeTeams at CoreProc as the product's UI/UX designer and one of its
 
 I adapted those two patterns for agents and teams.
 
-**Writing the requirements before designing.** For the chat list, I wrote the success criteria into the Figma file first and designed against them:
+**Writing the requirements down.** For the chat list, I wrote the success criteria into the Figma file and designed against them:
 
 1. Users can tell which AI team a chat belongs to directly from the chat list.
 2. No need to open a chat to identify its team.
@@ -86,7 +86,7 @@ Every item is checked off in the design file.
 
 **Built to scale and to fail gracefully.**
 - Initials take the first letter of the first two words, so a long team name still becomes a clean two-letter badge (requirement 7). Long chat titles truncate instead of wrapping.
-- Teams without a saved colour fall back to the brand mauve, so older chats look right with no data migration (requirement 8).
+- The badge reads each chat's team name and colour through its team, so chats created before the change show it too, without any data migration (requirement 8). If a colour is ever missing, it falls back to brand mauve.
 - When the sidebar collapses, the avatar alone identifies the team (requirements 3 and 4).
 - Individual-agent chats and Team Creator chats keep their own type icons, so the three kinds of chat stay distinct.
 
@@ -131,7 +131,7 @@ Facts and where they come from:
   Files: pages/Chat.vue, ProcessorThinkingMessage.vue, composables/useChat.ts, pages/Agents/Edit.vue.
   Before state: shared logo avatar, bg-mauve-500/10 bubble, name in text-eerie-black-100.
   After: getAgentInitials, getAgentColorForMessage, bubble rgba(...,0.1), DIVA rgba(231,150,250,0.1) + logo.
-- VIB-247 "Differentiate AI Teams in Chat List" (#199), merged 2026-01-26, co-authored with nardo.
+- VIB-247 "Differentiate AI Teams in Chat List" (#199), merged 2026-01-26, co-authored with a teammate.
   Deployed in "Deploy to production (#203)" 2026-01-26. 14 files, +205/−86.
   Before state: NavChats showed chat.title only.
   After: extractTeamName() in utils/string-utils.ts; fallback colour #c979dc; team_name second line;
