@@ -4,7 +4,9 @@ import { ScrollToPlugin } from 'gsap/ScrollToPlugin'
 
 gsap.registerPlugin(ScrollTrigger, ScrollToPlugin)
 
-const MOBILE_QUERY = '(max-width: 767px)'
+// Stacked layout: narrow screens, and short ones (a phone in landscape), where a
+// pinned panel would cut its content off. main.css repeats this query.
+export const STACKED_QUERY = '(max-width: 767px), (max-height: 500px)'
 
 /**
  * Section pager.
@@ -275,7 +277,7 @@ export function createHorizontalScroll({ wrap, track, onActive, onSettle }) {
   const build = () => {
     releasePanels()
     innerEls = []
-    mode = window.matchMedia(MOBILE_QUERY).matches ? 'v' : 'h'
+    mode = window.matchMedia(STACKED_QUERY).matches ? 'v' : 'h'
     if (mode === 'v') buildVertical()
     else buildHorizontal()
   }
@@ -308,7 +310,7 @@ export function createHorizontalScroll({ wrap, track, onActive, onSettle }) {
         // maps to an earlier panel and scrub eases back across it. Retarget the scrub
         // tween in place (start = end) — not kill(): ScrollTrigger reuses it.
         const p = arrivals[clamped] / total
-        st.getTween()?.resetTo('totalProgress', p, p)
+        st.getTween()?.resetTo?.('totalProgress', p, p)
         tl.progress(p)
       } else {
         // Lock snap to this arrival until a beat after the tween ends.

@@ -99,9 +99,9 @@
             </div>
             <!-- One block, not per line: each line already carries its own resting opacity. -->
             <div class="flex flex-col items-end text-right whitespace-nowrap" data-reveal="fade" data-reveal-at="0.37">
-              <p class="text-xs tracking-[0.3em] uppercase opacity-65 font-Gilroy">Navigate <span class="md:hidden">↓</span><span class="hidden md:inline">→</span></p>
-              <p class="hidden mt-1 text-xs opacity-65 font-Gilroy md:block">scroll or ← → keys</p>
-              <p class="mt-1 text-xs opacity-65 font-Gilroy md:hidden">swipe ↑ or ↓</p>
+              <p class="text-xs tracking-[0.3em] uppercase opacity-65 font-Gilroy">Navigate <span class="hidden stacked:inline">↓</span><span class="stacked:hidden">→</span></p>
+              <p class="mt-1 text-xs opacity-65 font-Gilroy stacked:hidden">scroll or ← → keys</p>
+              <p class="hidden mt-1 text-xs opacity-65 font-Gilroy stacked:block">swipe ↑ or ↓</p>
             </div>
           </div>
         </div>

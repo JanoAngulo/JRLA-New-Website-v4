@@ -49,27 +49,27 @@
             </h2>
             <div class="hairline rule-draw" data-reveal="draw" data-reveal-at="0.24"></div>
             <p class="font-Gilroy text-[0.95rem] md:text-lg leading-relaxed opacity-90 max-w-2xl text-pretty">
-              <span class="inline-block" data-reveal="fade" data-reveal-at="0.14">I'm Jano, a UI/UX designer and front-end developer from Bulacan</span> <span class="inline-block" data-reveal="fade" data-reveal-at="0.18">with <span class="dark:text-dark-primary text-light-primary font-Gilroy-extra-bold">4+ years</span> making things for screens</span> <span class="inline-block" data-reveal="fade" data-reveal-at="0.22">that feel <em class="not-italic dark:text-dark-primary text-light-primary font-Gilroy-extra-bold">considered</em>.</span>
+              <span data-reveal="fade" data-reveal-at="0.14">I'm Jano, a UI/UX designer and front-end developer from Bulacan</span> <span data-reveal="fade" data-reveal-at="0.18">with <span class="dark:text-dark-primary text-light-primary font-Gilroy-extra-bold">4+ years</span> making things for screens</span> <span data-reveal="fade" data-reveal-at="0.22">that feel <em class="not-italic dark:text-dark-primary text-light-primary font-Gilroy-extra-bold">considered</em>.</span>
             </p>
           </div>
 
-          <div class="grid grid-cols-2 items-start gap-x-5 gap-y-4 max-[380px]:gap-2 border-y border-current/12 py-4 md:flex md:flex-wrap md:items-center md:gap-4 md:border-0">
-            <div class="flex flex-col gap-1 min-w-0 md:min-w-[70px]" data-reveal="fade" data-reveal-at="0.1">
+          <div class="grid grid-cols-2 items-start gap-x-5 gap-y-4 max-[380px]:gap-2 border-y border-current/12 py-4 md:flex md:items-center md:gap-3 md:border-0">
+            <div class="flex flex-col gap-1 min-w-0 md:min-w-0" data-reveal="fade" data-reveal-at="0.1">
               <p class="font-Gilroy-extra-bold text-[1.6rem] md:text-[clamp(1.6rem,2.4vw,2.25rem)] max-[380px]:text-[1.2rem] leading-none tracking-[-0.02em] text-light-primary dark:text-dark-primary">{{ stats.years }}<span class="text-[0.7em] ml-0.5">+</span></p>
               <p class="font-Mono text-[0.58rem] md:text-[0.6rem] tracking-[0.22em] md:tracking-[0.28em] uppercase opacity-65">Years exp.</p>
             </div>
             <div class="hidden md:block w-px h-7 bg-current opacity-[0.18]"></div>
-            <div class="flex flex-col gap-1 min-w-0 md:min-w-[70px]" data-reveal="fade" data-reveal-at="0.14">
+            <div class="flex flex-col gap-1 min-w-0 md:min-w-0" data-reveal="fade" data-reveal-at="0.14">
               <p class="font-Gilroy-extra-bold text-[1.6rem] md:text-[clamp(1.6rem,2.4vw,2.25rem)] max-[380px]:text-[1.2rem] leading-none tracking-[-0.02em] text-light-primary dark:text-dark-primary">{{ stats.technologies }}</p>
               <p class="font-Mono text-[0.58rem] md:text-[0.6rem] tracking-[0.22em] md:tracking-[0.28em] uppercase opacity-65">Technologies</p>
             </div>
             <div class="hidden md:block w-px h-7 bg-current opacity-[0.18]"></div>
-            <div class="flex flex-col gap-1 min-w-0 md:min-w-[70px]" data-reveal="fade" data-reveal-at="0.18">
+            <div class="flex flex-col gap-1 min-w-0 md:min-w-0" data-reveal="fade" data-reveal-at="0.18">
               <p class="font-Gilroy-extra-bold text-[1.6rem] md:text-[clamp(1.6rem,2.4vw,2.25rem)] max-[380px]:text-[1.2rem] leading-none tracking-[-0.02em] text-light-primary dark:text-dark-primary">{{ stats.tools }}</p>
               <p class="font-Mono text-[0.58rem] md:text-[0.6rem] tracking-[0.22em] md:tracking-[0.28em] uppercase opacity-65">Creative Tools</p>
             </div>
             <div class="hidden md:block w-px h-7 bg-current opacity-[0.18]"></div>
-            <div class="flex flex-col gap-1 min-w-0 md:min-w-[70px]" data-reveal="fade" data-reveal-at="0.22">
+            <div class="flex flex-col gap-1 min-w-0 md:min-w-0" data-reveal="fade" data-reveal-at="0.22">
               <p class="font-Gilroy-extra-bold text-[1.6rem] md:text-[clamp(1.6rem,2.4vw,2.25rem)] max-[380px]:text-[1.2rem] leading-none tracking-[-0.02em] text-light-primary dark:text-dark-primary">{{ stats.disciplines }}</p>
               <p class="font-Mono text-[0.58rem] md:text-[0.6rem] tracking-[0.22em] md:tracking-[0.28em] uppercase opacity-65">Disciplines</p>
             </div>
@@ -355,7 +355,7 @@
   }
 
   /* Mobile */
-  @media (max-width: 767px) {
+  @media (max-width: 767px), (max-height: 500px) {
     .about-right {
       overflow: visible !important;
     }

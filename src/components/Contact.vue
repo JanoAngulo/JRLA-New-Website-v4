@@ -18,7 +18,7 @@
             </h2>
             <div class="rule-draw h-px w-16 bg-dark/40" data-reveal="draw" data-reveal-at="0.24"></div>
             <p class="font-Gilroy text-base sm:text-lg leading-relaxed max-w-md opacity-90">
-              <span class="inline-block" data-reveal="fade" data-reveal-at="0.12">I take front-end and UI/UX work that needs both the design and the code.</span> <span class="inline-block" data-reveal="fade" data-reveal-at="0.18">Send a message here, or download the CV first.</span>
+              <span data-reveal="fade" data-reveal-at="0.12">I take front-end and UI/UX work that needs both the design and the code.</span> <span data-reveal="fade" data-reveal-at="0.18">Send a message here, or download the CV first.</span>
             </p>
           </div>
 
@@ -173,6 +173,7 @@
 <script>
   import Botpoison from '@botpoison/browser'
   import { panelEntrance } from '../composables/panelEntrance'
+  import { STACKED_QUERY } from '../composables/useHorizontalScroll'
 
   const FORMSPARK_ACTION_URL = 'https://submit-form.com/dQ4bHCKeB'
   const BOTPOISON_KEY = 'pk_847c92ad-fbd6-4a5e-a078-3ba1270f4002'
@@ -237,7 +238,7 @@
           // Desktop: preventScroll, because a browser scroll of the pinned, clipped track
           // breaks the pager. Mobile stacks the panels on a native page scroll, where the
           // field must be scrolled into view or it opens the keyboard off screen.
-          if (window.matchMedia('(min-width: 768px)').matches) {
+          if (!window.matchMedia(STACKED_QUERY).matches) {
             try {
               el.focus({ preventScroll: true })
             } catch {

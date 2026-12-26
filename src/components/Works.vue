@@ -287,7 +287,7 @@
   export default {
     name: 'Works',
     emits: ['close', 'remeasure'],
-    mixins: [panelEntrance('works', { media: '(min-width: 768px)' })],
+    mixins: [panelEntrance('works', { media: '(min-width: 768px) and (min-height: 501px)' })],
     components: {
       AppDialog,
       WorkDetails: defineAsyncComponent(() => import('./WorkDetails.vue')),

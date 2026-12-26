@@ -31,9 +31,9 @@
               : 'opacity-75 hover:opacity-100 dark:text-light text-dark'
           ]">
           <span class="tabular-nums opacity-85 transition-transform duration-300 hover-fine:group-hover:-translate-y-px">0{{ item.idx + 1 }}</span>
-          <span class="hidden sm:inline">{{ item.label }}</span>
-          <!-- Below sm only the number shows; this keeps the accessible name "01 Home", which starts with what is visible. -->
-          <span class="sr-only sm:hidden">{{ item.label }}</span>
+          <span class="hidden md:inline">{{ item.label }}</span>
+          <!-- Below md only the number shows; this keeps the accessible name "01 Home", which starts with what is visible. -->
+          <span class="sr-only md:hidden">{{ item.label }}</span>
           <span
             class="absolute bottom-2 left-2 right-2 sm:left-3 sm:right-3 h-0.5 transition-transform duration-300 origin-left dark:bg-dark-primary bg-light-primary"
             :class="activeSlide === item.idx ? 'scale-x-100' : 'scale-x-0 opacity-60 hover-fine:group-hover:scale-x-100'"></span>

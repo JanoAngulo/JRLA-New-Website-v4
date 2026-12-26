@@ -4,6 +4,7 @@
   <navbar :activeSlide="activeIndex" @go="goTo"></navbar>
 
   <div
+    v-if="!stacked"
     class="fixed items-center hidden w-full pointer-events-none lg:grid top-14 start-0 app-slide"
     :style="{ zIndex: 'var(--z-nav)' }">
     <div class="flex justify-between w-full px-2 xl:px-3">
@@ -29,6 +30,7 @@
   </div>
 
   <div
+    v-if="!stacked"
     class="fixed bottom-4 end-4 flex flex-col gap-2 pointer-events-none lg:hidden"
     :style="{ zIndex: 'var(--z-nav)' }">
     <button
@@ -122,7 +124,7 @@
 </template>
 
 <script>
-  import { createHorizontalScroll } from '../composables/useHorizontalScroll'
+  import { createHorizontalScroll, STACKED_QUERY } from '../composables/useHorizontalScroll'
   import { bootState } from '../composables/bootState'
   import Home from './Home.vue'
   import Navbar from './Navbar.vue'
@@ -140,6 +142,7 @@
         desktopHeight: 0,
         mobileHeight: 0,
         windowWidth: 0,
+        stacked: false,
         activeIndex: 0,
         slideInView: 'home',
         // Set when travel stops; `slideInView` fires half a viewport early, too soon for entrances.
@@ -151,7 +154,8 @@
         // Home's entrance cue; `ready` fires while the overlay is still opaque.
         bootRevealing: bootState.revealing,
         deepLinking: false,
-        booted: false,
+        // The boot event fires once per visit; a later mount (404 → Back to Works) must not wait for it.
+        booted: bootState.revealing,
         pendingDeepLink: null
       }
     },
@@ -159,9 +163,8 @@
       lastIndex() {
         return SECTIONS.length - 1
       },
-      // Must match MOBILE_QUERY in useHorizontalScroll.
       isDesktop() {
-        return this.windowWidth >= 768
+        return !this.stacked
       }
     },
     methods: {
@@ -204,7 +207,7 @@
       onWorksRemeasure() {
         // A filter changes the pan length; reset to Works' top or the same scroll
         // pixels map to a later section.
-        if (this.windowWidth < 768 || !this.scroller) return
+        if (this.stacked || !this.scroller) return
         if (this.remeasureRaf) cancelAnimationFrame(this.remeasureRaf)
         this.remeasureRaf = requestAnimationFrame(() => {
           this.remeasureRaf = null
@@ -265,6 +268,7 @@
         const navbar = document.getElementById('mainNavbar')
         const navbarHeight = navbar ? navbar.offsetHeight : 0
         this.windowWidth = window.innerWidth
+        this.stacked = window.matchMedia(STACKED_QUERY).matches
         this.desktopHeight = window.innerHeight - navbarHeight
         this.mobileHeight = window.innerHeight - navbarHeight
       },
@@ -273,11 +277,11 @@
         this.resizeRaf = requestAnimationFrame(() => {
           this.resizeRaf = null
           const prevWidth = this.windowWidth
+          const wasStacked = this.stacked
           this.updateHeights()
           // iOS fires resize as the address bar toggles; refresh() would yank the
           // user mid-scroll, so mobile only refreshes on a width change.
-          const mobile = window.matchMedia('(max-width: 767px)').matches
-          if (mobile && window.innerWidth === prevWidth) return
+          if (this.stacked && wasStacked && window.innerWidth === prevWidth) return
           this.scroller?.refresh()
         })
       },

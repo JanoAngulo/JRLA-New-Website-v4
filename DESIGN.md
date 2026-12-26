@@ -313,7 +313,7 @@ Below the floor, hierarchy is carried by **type** — mono, uppercase, wide trac
 
 **Mobile inverts the model.** Under `768px` the pin is released entirely: the track becomes a column, `transform` is forced to `none`, panels grow to content height (`min-height: calc(100dvh - 3.5rem)`), inner `[data-pan-scroll]` regions unclamp, and numbered `.section-divider` rules appear between panels to keep the chapter metaphor legible in a vertical stack.
 
-**Breakpoints** (Tailwind v4 defaults): `sm 640` · `md 768` · `lg 1024` · `xl 1280` · `2xl 1536`. The meaningful line is `md` — above it the issue is horizontal, below it vertical.
+**Breakpoints** (Tailwind v4 defaults): `sm 640` · `md 768` · `lg 1024` · `xl 1280` · `2xl 1536`. The layout stacks below `md` and on any screen 500px tall or less (`STACKED_QUERY`, the `stacked:` variant). Otherwise the issue is horizontal.
 
 **Grid templates.**
 
