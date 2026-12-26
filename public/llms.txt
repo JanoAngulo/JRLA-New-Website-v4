@@ -1,6 +1,6 @@
 # John Russel L. Angulo (JRLA)
 
-> Portfolio of John Russel L. Angulo ("Jano"), a front-end developer and UI/UX designer from Bulacan, Philippines, who also edits video and draws vector art. Open to roles from 2026 onwards.
+> Portfolio of John Russel L. Angulo ("Jano"), a front-end developer and UI/UX designer from Bulacan, Philippines, who also edits video and draws vector art. Open to work.
 
 The site at https://jrla1219.web.app/ is a single-page Vue app with five panels: Home, Features, Works, About, Contact. Its content renders client-side, so this file is a plain-text summary of it.
 
@@ -24,11 +24,11 @@ The site at https://jrla1219.web.app/ is a single-page Vue app with five panels:
 
 - [Marlboro](https://marlboro.ph): design and development
 - [Vibeteams AI](https://vibeteams.ai/): design and development
-- [VibeTeams — Who's Talking?](https://vibeteams.ai/): featured case study — designing and building agent and team identity for multi-agent AI chat (VIB-91, VIB-247)
+- [VibeTeams: Who's Talking?](https://vibeteams.ai/): featured case study: designing and building agent and team identity for multi-agent AI chat (VIB-91, VIB-247)
 - [Masters Flying School](https://masters-flying-school.vercel.app): website design
 - [BYAHE](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/JanoAngulo/byahe-wordpress/main/blueprint.json): WordPress site, runs in WordPress Playground
 - [BOO Cyber Security](https://boo-cybersecurity.vercel.app/): concept cybersecurity brand, designed in Figma and built with React and Tailwind CSS
-- [Shawny's Fitness](https://shawnys-fitness-website.vercel.app/login): unsolicited spec build for a real Hagonoy gym — Nuxt 4 marketing site plus a member dashboard with an exercise library, routine builder and progress log. Not commissioned or endorsed by the gym; site copy and figures are placeholder.
+- [Shawny's Fitness](https://shawnys-fitness-website.vercel.app/dashboard): unsolicited spec build for a real Hagonoy gym: Nuxt 4 marketing site plus a member dashboard with an exercise library, routine builder and progress log. Not commissioned or endorsed by the gym; site copy and figures are placeholder.
 - [Lydia's Lechon](https://www.figma.com/proto/4o64d5ogXm2sePmgcQUqUY/Lydia-s-Lechon?page-id=3%3A3032&node-id=16-9799&viewport=7484%2C2019%2C0.12&t=wHAZ5eRK895LS4Hl-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=16%3A9761): proposed website design and style guide in Figma
 - [CoreProc, Inc. Brand](https://coreproc.com): brand and Website 2.0 design work
 - [Kappartner App](https://www.figma.com/proto/xWVbyE7m9NXe2y8Gh3CCOL/Kappartner-App-UI---Figma?page-id=0%3A1&node-id=1-7397&viewport=-5106%2C-635%2C0.45&t=1fhlNDJ70yY7q2YF-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=1%3A7397&show-proto-sidebar=1): mobile app UI in Figma

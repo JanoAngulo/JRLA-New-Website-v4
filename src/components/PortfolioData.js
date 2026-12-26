@@ -151,20 +151,20 @@ export default {
       {
         id: 'frontend',
         title: 'Frontend Developer',
-        description: `<p>I build responsive, user-friendly websites using HTML, CSS, Sass, and JavaScript. I work with TailwindCSS, Bootstrap, Vue.js, and Next.js  to create clean, performant interfaces. I use Git for version control and Docker to streamline workflows, always prioritizing speed, accessibility, and cross-browser compatibility.</p>
+        description: `<p>I build responsive websites with HTML, CSS, Sass, and JavaScript, using TailwindCSS, Bootstrap, Vue.js, and Next.js. I use Git for version control and Docker for repeatable setups, and I test across browsers.</p>
         <hr class="dark:border-dark-primary border-light-primary">
         <ul class="space-y-3">
         <li><i class="fa-solid fa-circle-check pe-2 dark:text-dark-primary text-light-primary" aria-hidden="true"></i> Responsive UI/UX design</li>
         <li><i class="fa-solid fa-circle-check pe-2 dark:text-dark-primary text-light-primary" aria-hidden="true"></i> Cross-browser compatibility</li>
         <li><i class="fa-solid fa-circle-check pe-2 dark:text-dark-primary text-light-primary" aria-hidden="true"></i> Performance-focused development</li>
         </ul>
-        <p>Semantic markup, keyboard support, and a fast first paint come standard, not as a later pass.</p>`,
+        <p>I build with semantic markup and keyboard support from the start, and I keep the first paint fast.</p>`,
         img: [frontend]
       },
 
       {
         id: 'uiux',
-        title: 'UI/UX Developer',
+        title: 'UI/UX Designer',
         description: `<p>I specialize in designing intuitive, user-centered interfaces using tools like Figma, Adobe XD, and Adobe Illustrator. I take a screen from wireframe to clickable prototype, then hold it together with a design system so the tenth screen matches the first.</p>
         <hr class="dark:border-dark-primary border-light-primary">
         <ul class="space-y-3">
@@ -224,6 +224,8 @@ export default {
         imgContent1: contentMarlboro,
         imgContent2: '',
         imgBackground: bgMarlboro,
+        // Pixel size of each board, so its box is reserved before it lazy-loads.
+        boardSizes: [[1600, 10801]],
         btnText: 'View Website',
         link: 'https://marlboro.ph'
       },
@@ -246,6 +248,8 @@ export default {
         imgContent1: contentVibeteams1,
         imgContent2: contentVibeteams2,
         imgBackground: bgVibeteams,
+        // Pixel size of each board, so its box is reserved before it lazy-loads.
+        boardSizes: [[1600, 10560], [1600, 8967]],
         btnText: 'View Website',
         link: 'https://vibeteams.ai/'
       },
@@ -257,7 +261,7 @@ export default {
         color: 'bg-[#1E0025]',
         border: 'border-[#E796FA]',
         thumbnail: squareVibeteamsWhosTalking,
-        title: `VibeTeams — Who's Talking?`,
+        title: `VibeTeams: Who's Talking?`,
         role: 'Design & Develop',
         tools: 'Figma, Vue & Tailwind',
         year: '2025–2026',
@@ -267,6 +271,8 @@ export default {
         imgSide: sideVibeteamsWhosTalking,
         imgContent1: vibeteamsWhosTalking1,
         imgContent2: vibeteamsWhosTalking2,
+        // Pixel size of each board, so its box is reserved before it lazy-loads.
+        boardSizes: [[2400, 7167], [2400, 15708]],
         imgBackground: '',
         btnText: 'View Website',
         link: 'https://vibeteams.ai/'
@@ -290,6 +296,8 @@ export default {
         imgContent1: mastersFlyingSchool1,
         imgContent2: mastersFlyingSchool2,
         imgBackground: '',
+        // Pixel size of each board, so its box is reserved before it lazy-loads.
+        boardSizes: [[1600, 5213], [1600, 7338]],
         btnText: 'View Website',
         link: 'https://masters-flying-school.vercel.app'
       },
@@ -313,6 +321,8 @@ export default {
         imgContent1: lydiasPart1,
         imgContent2: lydiasPart2,
         imgBackground: bgLydias,
+        // Pixel size of each board, so its box is reserved before it lazy-loads.
+        boardSizes: [[1600, 12037], [1600, 10400]],
         btnText: 'View Prototype',
         link: 'https://www.figma.com/proto/4o64d5ogXm2sePmgcQUqUY/Lydia-s-Lechon?page-id=3%3A3032&node-id=16-9799&viewport=7484%2C2019%2C0.12&t=wHAZ5eRK895LS4Hl-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=16%3A9761'
       },
@@ -337,6 +347,8 @@ export default {
         imgContent2: lydiasDSPart2,
         imgContent3: lydiasDSPart3,
         imgBackground: bgLydias,
+        // Pixel size of each board, so its box is reserved before it lazy-loads.
+        boardSizes: [[1600, 11295], [1640, 10876], [1640, 3429]],
         btnText: 'View Prototype',
         link: ''
       },
@@ -359,6 +371,8 @@ export default {
         imgContent1: byahe1,
         imgContent2: byahe2,
         imgBackground: '',
+        // Pixel size of each board, so its box is reserved before it lazy-loads.
+        boardSizes: [[1600, 5138], [1600, 8328]],
         btnText: 'Open Live Demo',
         link: 'https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/JanoAngulo/byahe-wordpress/main/blueprint.json'
       },
@@ -381,6 +395,8 @@ export default {
         imgContent1: coreProcWebsite1,
         imgContent2: '',
         imgBackground: '',
+        // Pixel size of each board, so its box is reserved before it lazy-loads.
+        boardSizes: [[1600, 7600]],
         btnText: 'View Live Website',
         link: 'https://coreproc.com'
       },
@@ -403,6 +419,8 @@ export default {
         imgContent1: boo1,
         imgContent2: boo2,
         imgBackground: '',
+        // Pixel size of each board, so its box is reserved before it lazy-loads.
+        boardSizes: [[1600, 5386], [1600, 11141]],
         btnText: 'View Website',
         link: 'https://boo-cybersecurity.vercel.app/'
       },
@@ -427,6 +445,8 @@ export default {
         imgContent1: contentKappartner,
         imgContent2: '',
         imgBackground: '',
+        // Pixel size of each board, so its box is reserved before it lazy-loads.
+        boardSizes: [[1600, 11367]],
         btnText: 'View Prototype',
         link: 'https://www.figma.com/proto/xWVbyE7m9NXe2y8Gh3CCOL/Kappartner-App-UI---Figma?page-id=0%3A1&node-id=1-7397&viewport=-5106%2C-635%2C0.45&t=1fhlNDJ70yY7q2YF-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=1%3A7397&show-proto-sidebar=1'
       },
@@ -450,6 +470,8 @@ export default {
         imgContent1: shawnys1,
         imgContent2: shawnys2,
         imgBackground: '',
+        // Pixel size of each board, so its box is reserved before it lazy-loads.
+        boardSizes: [[1600, 9380], [1600, 12051]],
         // Links to /dashboard, not the root: the public header has no route to the
         // dashboard, which is the whole point of the case study.
         btnText: 'Open the Member Dashboard',
@@ -474,6 +496,8 @@ export default {
         imgContent1: themeforge1,
         imgContent2: themeforge2,
         imgBackground: '',
+        // Pixel size of each board, so its box is reserved before it lazy-loads.
+        boardSizes: [[1600, 6250], [1600, 4193]],
         btnText: 'View Website',
         link: 'https://p4i0bit7.echoui.app/discord-theme-maker.html'
       },
@@ -487,7 +511,7 @@ export default {
         border: 'border-[#f5b647]',
         btnText: 'View Website',
         description:
-          'The project was inspired by the Company that I am working CoreProc, Inc. This is an approach to clone and redesign the landing page of our main website. Some of the assets that are included here are gathered in the CoreProc website, but the redesign was fixed and manipulated in Adobe XD.',
+          "A clone and redesign of the landing page for CoreProc, Inc., the company I work for. Some assets come from the CoreProc website. I reworked the design in Adobe XD.",
         link: 'https://coreproc-clone.web.app/',
         tools: [xd, illustrator, html, js, css, nextjs, tailwind]
       },
@@ -515,8 +539,10 @@ export default {
         border: 'border-[#c2c3a8]',
         btnText: 'View Website',
         description:
-          'Since the pandemic has kept people inside their homes, my mother enjoyed planting and taking care of different plants to keep her mind off of boredom. Watching her water the plants, change its soil, replacing their pots. I learned a thing or two about the plants that she is taking care of. \n\n This inspired me to make this little website inside Codepen where I added the different plants I liked and plants I wanted to have in the future.',
+          "My mother took up planting during the pandemic. Watching her water, change the soil and repot taught me a few things about her plants. That inspired this small CodePen site, where I added the plants I like and the ones I want to have someday.",
         link: 'https://codepen.io/Minosuke/full/XWyVvWN',
+        // CodePen refuses to be framed; the sheet shows the screenshot instead.
+        embed: false,
         tools: [html, js, css, vue, tailwind]
       },
 
@@ -529,8 +555,9 @@ export default {
         border: 'border-[#75be6d]',
         btnText: 'View Website',
         description:
-          'The reason for the creation of this website is when I saw a video reel on Facebook showing how to create a figma design for soda cans, then I was fascinated by the idea of it that I tried to recreate it in Codepen. Featuring hovers, sliders, responsiveness and its overall colorfullness, plus my likeness to these soda brands, it really made me happy.',
+          "A Facebook reel showed how to design soda cans in Figma, and I wanted to recreate the idea in CodePen. It has hover effects, sliders and a responsive layout. It is colorful, it features soda brands I like, and I enjoyed making it.",
         link: 'https://codepen.io/Minosuke/full/qBQxVgr',
+        embed: false,
         tools: [html, js, css, vue, tailwind]
       },
 
@@ -543,7 +570,7 @@ export default {
         title: "Rite n' Lite Soda Commercial",
         border: 'border-[#91cccf]',
         description:
-          'The soda commercial is done using Adobe Premiere Pro, all the videos of the can rolling, ice hitting the glass, and glass filling up with soda is all done and videograph by myself. The commercial is a project of mine in my previous subject in my college and in the subject of Mandarin.\n\nThis video project is done using Premiere Pro and After Effects.',
+          "A soda commercial edited in Premiere Pro and After Effects. I shot all the footage myself: the can rolling, ice hitting the glass and the glass filling with soda. I made it for my Mandarin class in college.",
         link: 'https://www.youtube.com/embed/4UYqmoFG7n8',
         tools: [premiere, afterEffects]
       },
@@ -556,7 +583,7 @@ export default {
         role: 'Video Edit',
         title: 'BulSu CICT Graduation',
         description:
-          'The culmination of dreams especially the students that are awaiting for their graduation is hyped by this teaser video which is made in Adobe After Effects and was done by me. This was given to me by our College Publication for the Graduation of the students in Academic Year 2020-2021.\n\nThis video project is done using After Effects.',
+          "A teaser video for the graduation of Academic Year 2020-2021, made in After Effects. Our college publication gave me the project to build excitement for the graduating students.",
         link: 'https://www.youtube.com/embed/FNDjo-7m0IU',
         tools: [afterEffects]
       },
@@ -569,7 +596,7 @@ export default {
         role: 'Video Edit',
         title: 'Service Management Track',
         description:
-          'When a new students enrolls for a specialization, it is quite hard for them to choose and grasp what is the difference between each specialization. Having the video that tackles what Service Management Program does for a student and what can the students expect when they take this track or specialization in college.\n\nThe project is done using Adobe After Effects and the images where done using Adobe Illustrator.',
+          "New students can find it hard to tell the specializations apart. This video explains what the Service Management track does for a student and what to expect from it. I animated it in After Effects with artwork from Adobe Illustrator.",
         link: 'https://www.youtube.com/embed/Vs1Uf9NXyBQ',
         tools: [afterEffects, illustrator]
       },
@@ -581,7 +608,7 @@ export default {
         feature: 'vector art',
         role: 'Vector Art',
         title: 'Underwater',
-        description: 'I have always been fascinated with the deep waters, some find it eerie or full of nightmares, but for me I always find it calming and quite relaxing especially when seeing sea creatures. \n\nThis Artwork is created and done with Adobe Illustrator.',
+        description: "Deep water has always fascinated me. Some people find it eerie, but I find it calming, especially when I see sea creatures. Made in Adobe Illustrator.",
         link: dlUnderwater,
         tools: [illustrator]
       },
@@ -593,7 +620,7 @@ export default {
         feature: 'vector art',
         role: 'Vector Art',
         title: 'Landscape',
-        description: 'Mountains and hills are some of the top places I have always wanted to go to, creating this art made me really excited on the possibility that maybe sooner or later I will be able to climb and traverse such beauty. \n\nThis Artwork is created and done with Adobe Illustrator.',
+        description: "I have always wanted to visit mountains and hills. Making this piece got me excited that sooner or later I may be able to climb them. Made in Adobe Illustrator.",
         link: dlLandscape,
         tools: [illustrator]
       },
@@ -606,7 +633,7 @@ export default {
         role: 'Vector Art',
         title: 'Lucifer Fallen Angel',
         description:
-          "Lucifers depiction in this artwork is where a story which there is a War in Heaven and it is the instance that Lucifer was expelled or banished from the heavenly realm and arrived in the terrestrial. Lucifer's emotion boasts how prideful of a character he is and the ambition caused him be lustful of power exceeding of God. \n\nThis Artwork is created and done with Adobe Illustrator.",
+          "This piece shows the moment after the War in Heaven when Lucifer is banished and arrives on Earth. His expression shows his pride. His ambition made him lust for power beyond God's. Made in Adobe Illustrator.",
         link: dlLucifer,
         tools: [illustrator]
       },
@@ -618,7 +645,7 @@ export default {
         role: 'Vector Art',
         title: 'Twice Dahyun',
         description:
-          'As a proud Dahyun stan, this piece is my tribute to her radiant energy and playful charm. Crafted with clean vector lines and soft color accents, it captures the essence of what makes her stand out: not just as an idol, but as an inspiration. A labor of love from one ONCE to another. \n\nThis Artwork is created and done with Adobe Illustrator.',
+          "As a proud Dahyun stan, I made this as a tribute to her energy and playful charm, with clean vector lines and soft color accents. From one ONCE to another. Made in Adobe Illustrator.",
         link: dlDahyun,
         tools: [illustrator]
       },
@@ -630,7 +657,7 @@ export default {
         role: 'Vector Art',
         title: 'Desert Night Time',
         description:
-          'A tranquil desert night brought to life through minimalist vector design. At its heart stands a lone camel in silhouette, framed by the soft glow of a radiant moon. This piece captures the quiet mystery of the desert and the serenity of solitude under starlit skies \n\nThis Artwork is created and done with Adobe Illustrator.',
+          "A quiet desert night in a minimal vector style. A lone camel stands in silhouette under a glowing moon and a starry sky. Made in Adobe Illustrator.",
         link: dlDesertNightTime,
         tools: [illustrator]
       }

@@ -2,13 +2,13 @@
   <div
     ref="worksSection"
     :class="['relative w-full md:overflow-hidden overflow-y-auto dark:text-light text-dark app-slide md:flex md:flex-col', { 'is-active': activeSlide === 'works' }]">
-    <div class="relative z-5 px-5 pt-5 md:px-8 md:pt-6 lg:px-12 lg:pt-8 bg-light dark:bg-dark md:shrink-0">
+    <div class="relative z-5 px-5 pt-5 md:px-8 md:pt-6 lg:px-17 lg:pt-8 bg-light dark:bg-dark md:shrink-0">
       <div class="works-header-meta flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-4 pb-4 border-b border-current/12" data-reveal="fade" data-reveal-y="-8" data-reveal-at="0.04">
-        <p class="font-Mono text-[10px] tracking-[0.3em] uppercase opacity-80">03 / Selected Works</p>
+        <h2 class="font-Mono text-[10px] tracking-[0.3em] uppercase opacity-80">03 / Selected Works</h2>
         <p class="font-Mono text-[10px] tracking-[0.3em] uppercase opacity-70" aria-live="polite">{{ filteredWorks.length }} / {{ works2.length }} Projects</p>
       </div>
 
-      <div class="no-swipe relative flex gap-[0.4rem] sm:gap-2 pt-4 pb-5 overflow-x-auto snap-x snap-proximity [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [-webkit-overflow-scrolling:touch] [mask-image:linear-gradient(to_right,#000_0,#000_calc(100%-24px),transparent_100%)] [-webkit-mask-image:linear-gradient(to_right,#000_0,#000_calc(100%-24px),transparent_100%)] sm:[mask-image:none] sm:[-webkit-mask-image:none]">
+      <div class="no-swipe relative flex gap-[0.4rem] sm:gap-2 pt-4 pb-5 overflow-x-auto snap-x snap-proximity [scrollbar-width:none] [&::-webkit-scrollbar]:hidden [-webkit-overflow-scrolling:touch] mask-[linear-gradient(to_right,#000_0,#000_calc(100%-24px),transparent_100%)] [-webkit-mask-image:linear-gradient(to_right,#000_0,#000_calc(100%-24px),transparent_100%)] sm:mask-none sm:[-webkit-mask-image:none]">
         <button
           v-for="(f, i) in filters"
           :key="f.id"
@@ -16,17 +16,17 @@
           :aria-pressed="activeFilter === f.id"
           data-reveal="fade"
           :data-reveal-at="0.1 + i * 0.05"
-          class="filter-pill group inline-flex items-center gap-[0.4rem] sm:gap-2 px-3 sm:px-[0.9rem] py-[0.55rem] sm:py-[0.6rem] font-Mono text-[0.65rem] sm:text-[0.7rem] tracking-[0.18em] sm:tracking-[0.22em] uppercase bg-transparent border rounded-full cursor-pointer transition-[background,border-color,color] duration-200 whitespace-nowrap shrink-0 snap-start"
+          class="filter-pill group inline-flex items-center min-h-11 gap-[0.4rem] sm:gap-2 px-3 sm:px-[0.9rem] py-[0.55rem] sm:py-[0.6rem] font-Mono text-[0.65rem] sm:text-[0.7rem] tracking-[0.18em] sm:tracking-[0.22em] uppercase bg-transparent border rounded-full cursor-pointer transition-[background,border-color,color] duration-200 whitespace-nowrap shrink-0 snap-start"
           :class="activeFilter === f.id ? 'bg-light-primary text-dark border-light-primary dark:bg-dark-primary dark:border-dark-primary' : 'border-current/50 hover:border-current/75'">
           <span>{{ f.label }}</span>
-          <span class="font-Mono tabular-nums text-[0.7rem] opacity-70 group-aria-pressed:opacity-80">{{ f.count }}</span>
+          <span class="font-Mono tabular-nums text-[0.7rem] opacity-70 group-aria-pressed:opacity-100">{{ f.count }}</span>
         </button>
       </div>
     </div>
 
     <!-- The filter fade sits on .works-grid, not the cards: GSAP writes card opacity inline.
          md:min-h-0 is load-bearing; without it the flex child never shrinks or scrolls. -->
-    <div data-pan-scroll class="pt-6 px-5 pb-12 md:pt-8 md:px-8 md:pb-12 md:flex-1 md:min-h-0 lg:px-12 lg:pb-16 md:overflow-y-auto">
+    <div data-pan-scroll class="pt-6 px-5 pb-12 md:pt-8 md:px-8 md:pb-12 md:flex-1 md:min-h-0 lg:px-17 lg:pb-16 md:overflow-y-auto">
       <div class="works-grid grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3 lg:gap-7" :class="{ 'is-swapping': swapping }">
         <div
           v-for="(item, i) in filteredWorks"
@@ -42,9 +42,9 @@
           class="work-card group relative flex flex-col text-left overflow-hidden w-full h-full p-0 [font:inherit] text-inherit cursor-pointer bg-light-card dark:bg-dark-card border border-current/6 transition-[border-color,translate,box-shadow] duration-300 ease-out surface-rest hover-fine:hover:border-light-primary hover-fine:hover:-translate-y-[3px] hover-fine:hover:shadow-(--shadow-lifted) dark:hover-fine:hover:border-dark-primary focus-visible:outline-2 focus-visible:outline-transparent focus-visible:border-light-primary focus-visible:-translate-y-[3px] focus-visible:shadow-[0_0_0_2px_var(--color-light-primary),var(--shadow-lifted)] dark:focus-visible:border-dark-primary dark:focus-visible:shadow-[0_0_0_2px_var(--color-dark-primary),var(--shadow-lifted)]"
           :aria-label="`Open ${item.title} project details`"
           @click="openWork(item)">
-          <div class="work-card-img relative aspect-[4/3] overflow-hidden bg-current/5" :class="{ 'work-card-img--contain': item.work === 'uiux' }">
+          <div class="work-card-img relative aspect-4/3 overflow-hidden bg-current/5" :class="{ 'work-card-img--contain': item.work === 'uiux' }">
             <LazyImage :src="item.thumbnail" :alt="item.title + ' thumbnail'" :eager="i < 3" />
-            <div class="absolute inset-0 z-3 flex items-center justify-center bg-dark/[0.78] opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100">
+            <div class="absolute inset-0 z-3 flex items-center justify-center bg-dark/78 opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100">
               <span class="inline-flex items-center gap-2 px-[1.2rem] py-[0.7rem] font-Mono text-xs tracking-[0.25em] uppercase text-light border border-light">
                 <i class="fa-solid fa-expand" aria-hidden="true"></i>
                 View Project
@@ -63,8 +63,8 @@
             <h3 class="text-[clamp(1.15rem,2vw,1.4rem)] tracking-[-0.02em] leading-[1.05] font-Gilroy-extra-bold uppercase">{{ item.title }}</h3>
             <div class="flex items-center gap-2 font-Mono text-xs tracking-[0.18em] uppercase opacity-80 pt-1">
               <span>{{ item.role }}</span>
-              <span class="opacity-65">·</span>
-              <span class="tabular-nums">{{ item.year }}</span>
+              <span v-if="item.year" class="opacity-65">·</span>
+              <span v-if="item.year" class="tabular-nums">{{ item.year }}</span>
             </div>
           </div>
         </button>
@@ -97,24 +97,30 @@
           <div class="hairline mt-3"></div>
         </div>
 
-        <div v-if="content.link" class="relative w-full">
-          <iframe :src="content.link" :title="content.title" frameborder="0" class="block w-full aspect-[9/16] min-h-[70vh] md:aspect-[16/10] md:min-h-0 bg-white border border-current/12" loading="lazy"></iframe>
+        <!-- Cross-origin frames never report errors, so the direct link stays visible under the frame. -->
+        <div v-if="content.link && content.embed" class="flex flex-col gap-2">
+          <div class="relative w-full">
+            <p v-if="!frameLoaded" class="absolute inset-0 grid place-content-center font-Mono text-xs tracking-[0.3em] uppercase text-dark" role="status">Loading preview…</p>
+            <iframe :src="content.link" :title="content.title" frameborder="0" class="relative block w-full aspect-9/16 min-h-[70vh] md:aspect-16/10 md:min-h-0 border border-current/12" :class="frameLoaded ? 'bg-white' : 'bg-white/60'" loading="lazy" @load="frameLoaded = true"></iframe>
+          </div>
+          <p class="font-Gilroy text-sm opacity-80">Preview not loading? <a :href="content.link" target="_blank" rel="noopener" class="inline-flex items-center min-h-11 underline">Open it in a new tab</a>.</p>
         </div>
+        <img v-else-if="content.thumbnail" :src="content.thumbnail" :alt="content.title + ' screenshot'" class="block w-full max-w-3xl aspect-4/3 object-contain bg-current/5" />
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-t border-current/12">
-          <div v-if="content.role" class="flex flex-col gap-[0.4rem] py-4 border-b border-current/12 sm:max-lg:[&:nth-child(even)]:border-l sm:max-lg:[&:nth-child(even)]:pl-4 lg:[&:not(:first-child)]:border-l lg:[&:not(:first-child)]:pl-4">
+          <div v-if="content.role" class="flex flex-col gap-[0.4rem] py-4 border-b border-current/12 sm:max-lg:even:border-l sm:max-lg:even:pl-4 lg:not-first:border-l lg:not-first:pl-4">
             <span class="font-Mono text-[0.625rem] tracking-[0.3em] uppercase opacity-65">Role</span>
             <span class="font-Gilroy text-[0.95rem] tracking-[-0.005em]">{{ content.role }}</span>
           </div>
-          <div v-if="content.year" class="flex flex-col gap-[0.4rem] py-4 border-b border-current/12 sm:max-lg:[&:nth-child(even)]:border-l sm:max-lg:[&:nth-child(even)]:pl-4 lg:[&:not(:first-child)]:border-l lg:[&:not(:first-child)]:pl-4">
+          <div v-if="content.year" class="flex flex-col gap-[0.4rem] py-4 border-b border-current/12 sm:max-lg:even:border-l sm:max-lg:even:pl-4 lg:not-first:border-l lg:not-first:pl-4">
             <span class="font-Mono text-[0.625rem] tracking-[0.3em] uppercase opacity-65">Year</span>
             <span class="font-Gilroy text-[0.95rem] tracking-[-0.005em] tabular-nums">{{ content.year }}</span>
           </div>
-          <div v-if="content.projectType" class="flex flex-col gap-[0.4rem] py-4 border-b border-current/12 sm:max-lg:[&:nth-child(even)]:border-l sm:max-lg:[&:nth-child(even)]:pl-4 lg:[&:not(:first-child)]:border-l lg:[&:not(:first-child)]:pl-4">
+          <div v-if="content.projectType" class="flex flex-col gap-[0.4rem] py-4 border-b border-current/12 sm:max-lg:even:border-l sm:max-lg:even:pl-4 lg:not-first:border-l lg:not-first:pl-4">
             <span class="font-Mono text-[0.625rem] tracking-[0.3em] uppercase opacity-65">Type</span>
             <span class="font-Gilroy text-[0.95rem] tracking-[-0.005em]">{{ content.projectType }}</span>
           </div>
-          <div v-if="content.status" class="flex flex-col gap-[0.4rem] py-4 border-b border-current/12 sm:max-lg:[&:nth-child(even)]:border-l sm:max-lg:[&:nth-child(even)]:pl-4 lg:[&:not(:first-child)]:border-l lg:[&:not(:first-child)]:pl-4">
+          <div v-if="content.status" class="flex flex-col gap-[0.4rem] py-4 border-b border-current/12 sm:max-lg:even:border-l sm:max-lg:even:pl-4 lg:not-first:border-l lg:not-first:pl-4">
             <span class="font-Mono text-[0.625rem] tracking-[0.3em] uppercase opacity-65">Status</span>
             <span class="font-Gilroy text-[0.95rem] tracking-[-0.005em]">{{ content.status }}</span>
           </div>
@@ -135,10 +141,10 @@
         </div>
 
         <div v-if="content.link" class="flex flex-col gap-3 pt-3 sm:flex-row">
-          <button type="button" class="btn btn-primary group" @click="openLink(content.link)">
+          <a :href="content.link" target="_blank" rel="noopener" class="btn btn-primary group no-underline">
             <span>{{ content.btnText || 'Visit Live' }}</span>
-            <i class="fa-solid fa-arrow-up-right-from-square transition-transform duration-250 ease-in-out hover-fine:group-hover:translate-x-[2px] hover-fine:group-hover:-translate-y-[2px]" aria-hidden="true"></i>
-          </button>
+            <i class="fa-solid fa-arrow-up-right-from-square transition-transform duration-250 ease-in-out hover-fine:group-hover:translate-x-0.5 hover-fine:group-hover:-translate-y-0.5" aria-hidden="true"></i>
+          </a>
           <button type="button" class="btn btn-ghost" @click="closeOffCanvas">
             <span>Close</span>
             <i class="fa-solid fa-xmark" aria-hidden="true"></i>
@@ -149,23 +155,29 @@
 
     <app-dialog variant="modal" :open="isModalOpen" :aria-label="content.title || 'Project'" @close="isModalOpen = false">
       <div class="flex flex-col gap-5 text-dark dark:text-light min-w-[min(80vw,720px)]">
-        <iframe
-          v-if="content.type === 'video'"
-          :src="content.link"
-          :title="content.title"
-          class="w-full aspect-video bg-black"
-          frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen>
-        </iframe>
+        <div v-if="content.type === 'video'" class="flex flex-col gap-2">
+          <div class="relative bg-black">
+            <p v-if="!frameLoaded" class="absolute inset-0 grid place-content-center font-Mono text-xs tracking-[0.3em] uppercase text-light" role="status">Loading video…</p>
+            <iframe
+              :src="content.link"
+              :title="content.title"
+              class="relative block w-full aspect-video"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+              @load="frameLoaded = true">
+            </iframe>
+          </div>
+        </div>
 
         <div v-else-if="content.type === 'vector'" class="relative overflow-hidden bg-current/5">
-          <img :src="content.link" :alt="content.title" loading="eager" fetchpriority="high" decoding="async" class="block w-full h-auto object-contain" />
-          <button type="button" class="btn btn-primary absolute bottom-4 right-4 px-[0.85rem] py-[0.55rem] hover-fine:hover:-translate-y-0.5" @click="downloadImage(content.link)" aria-label="Download artwork">
+          <p v-if="imageFailed" class="py-16 px-6 text-center font-Gilroy" role="alert">The artwork did not load. Use Download to get the file.</p>
+          <img v-else :src="content.thumbnail" :alt="content.title" width="2000" height="1125" fetchpriority="high" decoding="async" class="block w-full h-auto aspect-video object-contain" @error="imageFailed = true" />
+          <a :href="content.link" download class="btn btn-primary no-underline absolute bottom-4 right-4 min-h-11 px-[0.85rem] py-[0.55rem] hover-fine:hover:-translate-y-0.5" aria-label="Download artwork">
             <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
             <span>Download</span>
-          </button>
+          </a>
         </div>
 
         <div class="flex flex-col gap-[0.4rem]">
@@ -294,6 +306,8 @@
         works2: portfolioData.portfolio.myWorks2,
         activeFilter: 'all',
         swapping: false,
+        frameLoaded: false,
+        imageFailed: false,
         isModalOpen: false,
         isOffcanvasOpen: false,
         isUiUx: false,
@@ -419,27 +433,6 @@
         this.content.projectType = ''
         this.content.status = ''
       },
-      openLink(link) {
-        window.open(link, '_blank', 'noopener')
-      },
-      downloadImage(img) {
-        fetch(img)
-          .then((response) => response.blob())
-          .then((blob) => {
-            const url = URL.createObjectURL(blob)
-            const a = document.createElement('a')
-            a.style.display = 'none'
-            a.download = img.split('/').pop()
-            a.href = url
-            document.body.appendChild(a)
-            a.click()
-            document.body.removeChild(a)
-            URL.revokeObjectURL(url)
-          })
-          .catch(() => {
-            alert('Failed to download image.')
-          })
-      },
       openWork(item) {
         if (item.work === 'uiux') {
           this.isUiUx = true
@@ -455,6 +448,9 @@
         }
       },
       assignContent(item) {
+        this.frameLoaded = false
+        this.imageFailed = false
+        this.content.embed = item.embed !== false
         this.content.type = item.work
         this.content.thumbnail = item.thumbnail
         this.content.link = item.link
