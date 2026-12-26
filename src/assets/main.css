@@ -6,6 +6,9 @@
    Use as `hover-fine:hover:…` or `hover-fine:group-hover:…`. */
 @custom-variant hover-fine (@media (hover: hover) and (pointer: fine));
 
+/* Matches STACKED_QUERY in useHorizontalScroll. */
+@custom-variant stacked (@media (max-width: 767px), (max-height: 500px));
+
 @theme {
   --color-dark: #18181b;
   --color-dark-card: #212124;
@@ -368,7 +371,7 @@ html {
 }
 
 /* Mobile: no horizontal pin — panels stack and scroll vertically. */
-@media (max-width: 767px) {
+@media (max-width: 767px), (max-height: 500px) {
   .h-scroll-wrap {
     height: auto;
     overflow: visible;

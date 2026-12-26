@@ -5,22 +5,20 @@
     <div class="grid grid-cols-1 grid-rows-[auto_auto] min-h-full w-full md:grid-cols-[40fr_60fr] md:grid-rows-1 md:h-full">
       <!-- Left: accent block with pull-quote and contact card -->
       <section data-accent-surface class="contact-left relative dark:bg-dark-primary bg-light-primary text-dark overflow-x-hidden md:overflow-y-auto min-h-0 h-auto max-md:overflow-visible">
-        <div class="relative flex flex-col justify-between p-6 md:p-10 lg:p-[clamp(2.5rem,6vh,3.5rem)] gap-[clamp(1.25rem,3.5vh,2rem)] min-h-full">
+        <div class="relative flex flex-col justify-between p-6 md:p-10 lg:p-[clamp(2.5rem,6vh,3.5rem)] lg:px-17 gap-[clamp(1.25rem,3.5vh,2rem)] min-h-full">
           <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-4 font-Mono text-[10px] tracking-[0.3em] uppercase" data-reveal="fade" data-reveal-at="0.06">
             <span>05 / Contact</span>
-            <span class="hidden sm:inline opacity-90">Reach Out</span>
           </div>
 
           <div class="flex flex-col gap-5">
-            <p class="font-Mono text-xs tracking-[0.35em] uppercase opacity-90" data-reveal="fade" data-reveal-at="0.08">/ Open Brief</p>
             <h2 class="text-[clamp(2.25rem,min(4.8vw,8.5vh),4.25rem)] tracking-[-0.035em] font-Gilroy-extra-bold uppercase leading-[0.9]">
-              <span class="reveal-line leading-none"><span class="ch-inner" data-reveal="line" data-reveal-at="0.1">Let's build</span></span>
-              <span class="reveal-line leading-none"><span class="ch-inner" data-reveal="line" data-reveal-at="0.16">something</span></span>
-              <span class="reveal-line leading-none"><span class="ch-inner [-webkit-text-fill-color:transparent] [-webkit-text-stroke:1.5px_var(--color-dark)] opacity-85" data-reveal="line" data-reveal-at="0.22">together.</span></span>
+              <span class="reveal-line leading-none"><span class="ch-inner" data-reveal="line" data-reveal-at="0.1">Got a role</span></span>
+              <span class="reveal-line leading-none"><span class="ch-inner" data-reveal="line" data-reveal-at="0.16">or a brief?</span></span>
+              <span class="reveal-line leading-none"><span class="ch-inner [-webkit-text-fill-color:transparent] [-webkit-text-stroke:1.5px_var(--color-dark)] opacity-85" data-reveal="line" data-reveal-at="0.22">Let's talk.</span></span>
             </h2>
             <div class="rule-draw h-px w-16 bg-dark/40" data-reveal="draw" data-reveal-at="0.24"></div>
             <p class="font-Gilroy text-base sm:text-lg leading-relaxed max-w-md opacity-90">
-              <span class="inline-block" data-reveal="fade" data-reveal-at="0.12">Hiring for a front-end or UI/UX role? </span><span class="inline-block" data-reveal="fade" data-reveal-at="0.18">Have a brief that needs both the design and the code? </span><span class="inline-block" data-reveal="fade" data-reveal-at="0.2">Tell me about it here, or grab the CV first.</span>
+              <span data-reveal="fade" data-reveal-at="0.12">I take front-end and UI/UX work that needs both the design and the code.</span> <span data-reveal="fade" data-reveal-at="0.18">Send a message here, or download the CV first.</span>
             </p>
           </div>
 
@@ -28,19 +26,19 @@
             <div class="border-t border-dark/20" data-reveal="fade" data-reveal-y="0" data-reveal-at="0.12">
               <div class="flex justify-between items-baseline py-[0.65rem] border-b border-dark/20 gap-4" data-reveal="fade" data-reveal-at="0.14">
                 <span class="font-Mono text-[0.7rem] tracking-[0.3em] uppercase opacity-90 shrink-0">Email</span>
-                <a href="mailto:Angulo.johnrussel.l.7814@gmail.com" class="font-Gilroy text-sm tracking-[-0.005em] text-right break-words underline decoration-1 underline-offset-[3px] transition-[text-decoration-thickness] duration-200 hover:decoration-2">angulo.johnrussel.l.7814@gmail.com</a>
+                <a href="mailto:Angulo.johnrussel.l.7814@gmail.com" class="inline-flex items-center justify-end min-w-0 min-h-11 -my-3 font-Gilroy text-sm tracking-[-0.005em] text-right wrap-break-word underline decoration-1 underline-offset-[3px] transition-[text-decoration-thickness] duration-200 hover:decoration-2"><span>angulo.johnrussel.l.7814<wbr />@gmail.com</span></a>
               </div>
               <div class="flex justify-between items-baseline py-[0.65rem] border-b border-dark/20 gap-4" data-reveal="fade" data-reveal-at="0.18">
                 <span class="font-Mono text-[0.7rem] tracking-[0.3em] uppercase opacity-90 shrink-0">Based</span>
-                <span class="font-Gilroy text-sm tracking-[-0.005em] text-right break-words">Bulacan · PH</span>
+                <span class="font-Gilroy text-sm tracking-[-0.005em] text-right wrap-break-word">Bulacan · PH</span>
               </div>
               <div class="flex justify-between items-baseline py-[0.65rem] border-b border-dark/20 gap-4" data-reveal="fade" data-reveal-at="0.22">
                 <span class="font-Mono text-[0.7rem] tracking-[0.3em] uppercase opacity-90 shrink-0">Status</span>
-                <span class="font-Gilroy text-sm tracking-[-0.005em] text-right break-words flex items-center gap-2"><span class="status-dot w-[0.45rem] h-[0.45rem] rounded-full bg-dark/85"></span> Available 2026</span>
+                <span class="font-Gilroy text-sm tracking-[-0.005em] text-right wrap-break-word flex items-center gap-2"><span class="status-dot w-[0.45rem] h-[0.45rem] rounded-full bg-dark/85"></span> Available for work</span>
               </div>
               <div class="flex justify-between items-baseline py-[0.65rem] border-b border-dark/20 gap-4" data-reveal="fade" data-reveal-at="0.24">
                 <span class="font-Mono text-[0.7rem] tracking-[0.3em] uppercase opacity-90 shrink-0">CV</span>
-                <a href="/downloads/Angulo-John-Russel-CV.pdf" download="Angulo-John-Russel-CV.pdf" class="font-Gilroy text-sm tracking-[-0.005em] text-right underline decoration-1 underline-offset-[3px] transition-[text-decoration-thickness] duration-200 hover:decoration-2">Download PDF</a>
+                <a href="/downloads/Angulo-John-Russel-CV.pdf" download="Angulo-John-Russel-CV.pdf" class="inline-flex items-center justify-end min-h-11 -my-3 font-Gilroy text-sm tracking-[-0.005em] text-right underline decoration-1 underline-offset-[3px] transition-[text-decoration-thickness] duration-200 hover:decoration-2">Download PDF</a>
               </div>
             </div>
 
@@ -66,14 +64,8 @@
       <section class="contact-right relative dark:bg-dark bg-light dark:text-light text-dark md:overflow-y-auto" data-reveal="slide" data-reveal-x="3" data-reveal-at="0.06">
         <div class="dot-grid bg-size-[22px_22px]" aria-hidden="true"></div>
 
-        <div class="relative flex flex-col p-6 md:p-10 lg:p-14 gap-6 md:h-full">
-          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-4 font-Mono text-[10px] tracking-[0.3em] uppercase" data-reveal="fade" data-reveal-at="0.1" data-reveal-o="0.7">
-            <span>Drop a Line</span>
-            <span class="hidden sm:inline">Form / 01</span>
-          </div>
-
+        <div class="relative flex flex-col p-6 md:p-10 lg:p-14 lg:px-17 md:max-lg:pr-20 gap-6 md:h-full">
           <div class="space-y-3">
-            <p class="font-Mono text-xs tracking-[0.35em] uppercase opacity-65" data-reveal="fade" data-reveal-at="0.14">/ Send a Message</p>
             <h3 class="font-Gilroy-extra-bold uppercase leading-[0.95] text-[clamp(1.5rem,2.4vw,2rem)] tracking-[-0.02em]">
               <span class="reveal-line leading-none"><span class="cfh-inner" data-reveal="line" data-reveal-at="0.18">Tell me <em class="not-italic dark:text-dark-primary text-light-primary">what's</em> on your mind</span></span>
             </h3>
@@ -81,7 +73,7 @@
           </div>
 
           <form @submit.prevent="onSubmit" class="pt-5 flex flex-col gap-5 flex-1" novalidate data-reveal="fade" data-reveal-at="0.26">
-            <div class="grid gap-5 md:grid-cols-2">
+            <div class="grid gap-5 lg:grid-cols-2">
               <div class="group/field flex flex-col gap-[0.4rem]">
                 <label for="Name" class="font-Mono text-[0.7rem] tracking-[0.3em] uppercase opacity-65 origin-left transition-[color,opacity,transform,translate] duration-250 group-focus-within/field:opacity-100 group-focus-within/field:-translate-y-0.5 group-focus-within/field:text-light-primary dark:group-focus-within/field:text-dark-primary">Name</label>
                 <div class="relative">
@@ -128,7 +120,7 @@
               <div v-if="isSuccess" class="flex items-center gap-3 px-[1.1rem] py-[0.95rem] font-Mono text-xs tracking-[0.18em] uppercase border-l bg-[color-mix(in_oklab,var(--color-success)_12%,transparent)] text-success-text border-l-success dark:bg-[color-mix(in_oklab,var(--color-success-dark)_14%,transparent)] dark:text-success-text-dark dark:border-l-success-dark">
                 <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
                 <span>Message received. I'll get back to you soon.</span>
-                <button type="button" class="ml-auto grid place-content-center min-w-11 min-h-11 -my-2 cursor-pointer opacity-70 transition-opacity duration-200 bg-transparent border-0 text-inherit rounded-[4px] hover:opacity-100" @click="isSuccess = false" aria-label="Dismiss confirmation"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+                <button type="button" class="ml-auto grid place-content-center min-w-11 min-h-11 -my-2 cursor-pointer opacity-70 transition-opacity duration-200 bg-transparent border-0 text-inherit rounded-sm hover:opacity-100" @click="isSuccess = false" aria-label="Dismiss confirmation"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
               </div>
             </Transition>
             <Transition name="slide-fade">
@@ -181,6 +173,7 @@
 <script>
   import Botpoison from '@botpoison/browser'
   import { panelEntrance } from '../composables/panelEntrance'
+  import { STACKED_QUERY } from '../composables/useHorizontalScroll'
 
   const FORMSPARK_ACTION_URL = 'https://submit-form.com/dQ4bHCKeB'
   const BOTPOISON_KEY = 'pk_847c92ad-fbd6-4a5e-a078-3ba1270f4002'
@@ -245,7 +238,7 @@
           // Desktop: preventScroll, because a browser scroll of the pinned, clipped track
           // breaks the pager. Mobile stacks the panels on a native page scroll, where the
           // field must be scrolled into view or it opens the keyboard off screen.
-          if (window.matchMedia('(min-width: 768px)').matches) {
+          if (!window.matchMedia(STACKED_QUERY).matches) {
             try {
               el.focus({ preventScroll: true })
             } catch {

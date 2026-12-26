@@ -13,7 +13,7 @@ const routes = [
     name: 'Works',
     component: Works,
     meta: {
-      title: `${SITE} · UI/UX Developer`,
+      title: 'John Russel Angulo · Front-End Developer & UI/UX Designer',
       description: SITE_DESC,
       robots: 'index, follow, max-image-preview:large'
     },

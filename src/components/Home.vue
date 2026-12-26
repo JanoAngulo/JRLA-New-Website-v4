@@ -7,10 +7,10 @@
         <!-- Hairline on the seam between the designer and developer halves. -->
         <div class="seam bg-current/20" aria-hidden="true" data-reveal="draw" data-reveal-at="0.1"></div>
 
-        <div class="relative flex flex-col justify-between h-full p-6 md:p-10 lg:p-14 max-md:py-12 max-md:gap-8 max-md:min-h-full">
+        <div class="relative flex flex-col justify-between h-full p-6 md:p-10 lg:p-14 lg:px-17 max-md:py-12 max-md:gap-8 max-md:min-h-full">
           <div class="flex items-center gap-3 text-xs tracking-[0.3em] uppercase font-Mono" data-reveal="fade" data-reveal-at="0.06">
             <span class="status-dot w-2 h-2 rounded-full bg-current opacity-90"></span>
-            <span>Available · 2026</span>
+            <span>Available for work</span>
           </div>
 
           <div class="flex flex-col gap-3">
@@ -44,10 +44,9 @@
           <span data-reveal="drift" data-reveal-at="0.34" class="font-Gilroy-extra-bold dark:text-light/5 text-dark/5 text-[clamp(8rem,28vw,22rem)] tracking-[-0.01em] leading-[0.8] [writing-mode:vertical-rl] rotate-180">JRLA</span>
         </div>
 
-        <div class="relative flex flex-col justify-between h-full p-6 md:p-10 lg:p-14 max-md:gap-10 max-md:min-h-full">
+        <div class="relative flex flex-col justify-between h-full p-6 md:p-10 lg:p-14 lg:px-17 max-md:gap-10 max-md:min-h-full">
           <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-4 text-xs tracking-[0.3em] uppercase font-Mono" data-reveal="fade" data-reveal-at="0.08" data-reveal-o="0.7">
             <span>01 / Home</span>
-            <span class="hidden sm:inline">v.04</span>
           </div>
 
           <div class="max-w-lg @container flex flex-col gap-[clamp(1.25rem,3.2vw,2rem)]">
@@ -81,7 +80,7 @@
             </div>
           </div>
 
-          <div class="flex items-end justify-between gap-6">
+          <div class="flex items-end justify-between gap-6 md:max-lg:pr-16">
             <div class="flex flex-col gap-3">
               <!-- data-reveal-o keeps the tween from landing at full opacity over the 65% rest. -->
               <p class="text-xs tracking-[0.3em] uppercase opacity-65 font-Gilroy" data-reveal="fade" data-reveal-at="0.34" data-reveal-o="0.65">Find me</p>
@@ -99,10 +98,10 @@
               </div>
             </div>
             <!-- One block, not per line: each line already carries its own resting opacity. -->
-            <div class="flex flex-col items-end text-right" data-reveal="fade" data-reveal-at="0.37">
-              <p class="text-xs tracking-[0.3em] uppercase opacity-65 font-Gilroy">Navigate <span class="md:hidden">↓</span><span class="hidden md:inline">→</span></p>
-              <p class="hidden mt-1 text-xs opacity-65 font-Gilroy md:block">scroll or ← → keys</p>
-              <p class="mt-1 text-xs opacity-65 font-Gilroy md:hidden">swipe ↑ or ↓</p>
+            <div class="flex flex-col items-end text-right whitespace-nowrap" data-reveal="fade" data-reveal-at="0.37">
+              <p class="text-xs tracking-[0.3em] uppercase opacity-65 font-Gilroy">Navigate <span class="hidden stacked:inline">↓</span><span class="stacked:hidden">→</span></p>
+              <p class="mt-1 text-xs opacity-65 font-Gilroy stacked:hidden">scroll or ← → keys</p>
+              <p class="hidden mt-1 text-xs opacity-65 font-Gilroy stacked:block">swipe ↑ or ↓</p>
             </div>
           </div>
         </div>

@@ -28,7 +28,7 @@ Neither is subordinate to the other. Both must be reachable from a shallow visit
 
 **Four-discipline range in one person** — front-end development, UI/UX design, video editing, and vector art — each backed by real shipped work, not claimed capability.
 
-A neighboring portfolio cannot truthfully copy this because the evidence is per-discipline and countable: 20 work entries split 7 UI/UX · 5 website · 5 vector · 3 video (`src/components/PortfolioData.js`). The claim rests on that spread being visible, categorized, and browsable — not on a skills list.
+A neighboring portfolio cannot truthfully copy this because the evidence is per-discipline and countable: 23 work entries split 12 UI/UX · 3 website · 5 vector · 3 video (`src/components/PortfolioData.js`). The claim rests on that spread being visible, categorized, and browsable — not on a skills list.
 
 ## Operating Context
 
@@ -63,14 +63,14 @@ A neighboring portfolio cannot truthfully copy this because the evidence is per-
 ## Brand Commitments
 
 - Name: **John Russel L. Angulo** — "JRLA" as the mark, "Jano" in first-person copy.
-- Located in **Bulacan, Philippines**. Availability stated as **2026 onwards**.
+- Located in **Bulacan, Philippines**. Availability stated as **available for work**, with no year.
 - Voice: confident, technical, low word count. Not corporate, not cute.
 - Channels, all live and canonical: email `Angulo.johnrussel.l.7814@gmail.com` · [LinkedIn](https://www.linkedin.com/in/jrla1219/) · [Facebook](https://www.facebook.com/Jano1219) · [Behance](https://www.behance.net/JRLA).
 
 ## Evidence on Hand
 
 **Real**
-- 20 work entries in [src/components/PortfolioData.js](src/components/PortfolioData.js) — 7 `uiux`, 5 `website`, 5 `vector`, 3 `video`. All have thumbnails and external links; UI/UX entries carry case-study imagery.
+- 23 work entries in [src/components/PortfolioData.js](src/components/PortfolioData.js) — 12 `uiux`, 3 `website`, 5 `vector`, 3 `video`. All have thumbnails and external links; UI/UX entries carry case-study imagery.
 - CV at [public/downloads/Angulo-John-Russel-CV.pdf](public/downloads/Angulo-John-Russel-CV.pdf).
 - Portrait photograph (About panel), shot in Bulacan.
 - Self-reported counts surfaced as stats: 4+ years (first paid work 2021, "Est. 2021" on Home), 14 technologies and 9 creative tools (both counted in code from the About skill lists, which mirror the Features toolkit grids), 4 disciplines.

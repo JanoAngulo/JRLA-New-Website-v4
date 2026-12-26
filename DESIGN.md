@@ -301,7 +301,7 @@ Below the floor, hierarchy is carried by **type** — mono, uppercase, wide trac
 
 **The Attached Label Rule.** Mono exists to name a value: `ROLE`, `YEAR`, `TOOLS`, `BASED IN`, `AVAILABLE`, `04 / BIOGRAPHY`. A mono string with nothing beneath or beside it is mono used as decoration — rewrite it as body copy or delete it.
 
-**The Slash Rule.** Chapter labels and plate captions use a slash: `04 / BIOGRAPHY`, `/ OPEN BRIEF`, `/ PHOTOGRAPHED IN BULACAN`. This matches the masthead (`ISSUE / 2026`, `FORM / 01`). A middle dot (`·`) joins items in a list (`Bulacan · PH`). Rendered text never uses an em dash, in labels or in prose (decided 2026-11-20).
+**The Slash Rule.** Chapter labels and plate captions use a slash: `04 / BIOGRAPHY`, `/ PHOTOGRAPHED IN BULACAN`. This matches the masthead (`ISSUE / 2026`). A middle dot (`·`) joins items in a list (`Bulacan · PH`). Rendered text never uses an em dash, in labels or in prose (decided 2026-11-20).
 
 **The Loud-Once Rule.** GilroyExtraBold is for type meant to be felt across the room. One display-scale element per panel, maximum. Everything else steps down to headline or below.
 
@@ -313,7 +313,7 @@ Below the floor, hierarchy is carried by **type** — mono, uppercase, wide trac
 
 **Mobile inverts the model.** Under `768px` the pin is released entirely: the track becomes a column, `transform` is forced to `none`, panels grow to content height (`min-height: calc(100dvh - 3.5rem)`), inner `[data-pan-scroll]` regions unclamp, and numbered `.section-divider` rules appear between panels to keep the chapter metaphor legible in a vertical stack.
 
-**Breakpoints** (Tailwind v4 defaults): `sm 640` · `md 768` · `lg 1024` · `xl 1280` · `2xl 1536`. The meaningful line is `md` — above it the issue is horizontal, below it vertical.
+**Breakpoints** (Tailwind v4 defaults): `sm 640` · `md 768` · `lg 1024` · `xl 1280` · `2xl 1536`. The layout stacks below `md` and on any screen 500px tall or less (`STACKED_QUERY`, the `stacked:` variant). Otherwise the issue is horizontal.
 
 **Grid templates.**
 
@@ -567,7 +567,7 @@ Outside these: GSAP timing for scroll and gesture work (`0.5s` sheet settle, `0.
 | Unattended motion | WCAG 2.2.2: anything that moves on its own stops within 5s or has a pause control. The pulse runs 4s, the tagline types in under 2s, and the ticker has its button. Each one is gated on the panel root's `.is-active`, so it replays when the visitor comes back and never runs off screen |
 | Sheet dismiss | Distance (12% of sheet height, floored at 64px) **or** velocity (>0.11 px/ms downward flick). Over-drag upward gets `pow(0.7) × 0.5` resistance; a failed dismiss settles on `back.out(1.1)` |
 | Theme swap | View Transition cross-fade, `--dur-base`, opacity only. Progressive enhancement — no API or reduced motion falls through to the instant swap |
-| Boot screen | Whole choreography scaled by one `BOOT_TEMPO` constant (currently `1.5`) shared between the CSS `calc()`s and the JS hold; plays once per session, resolves on `window.load` capped at `MIN_HOLD + 1000ms`, skipped entirely under reduced motion |
+| Boot screen | Whole choreography scaled by one `BOOT_TEMPO` constant (currently `1.5`) shared between the CSS `calc()`s and the JS hold; plays on every load, resolves on `window.load` capped at `MIN_HOLD + 1000ms`, skipped entirely under reduced motion |
 | Reduced motion | Movement removed, feedback kept: animations to `0.01ms` / one iteration, `transition-property` narrowed to colour · background · border · outline · fill · stroke · opacity · shadow at `150ms` on `--ease-out`. Panel entrances build no timeline at all, which leaves every element in its natural visible state |
 
 ## Z-Index Scale
@@ -657,7 +657,7 @@ Hash sync: `useHorizontalScroll`'s `onActive(idx)` callback fires as each panel 
 
 ## Portfolio Data
 
-Source: [src/components/PortfolioData.js](src/components/PortfolioData.js) — 20 entries.
+Source: [src/components/PortfolioData.js](src/components/PortfolioData.js) — 23 entries.
 
 Categories `uiux` · `website` · `video` · `vector` drive filtering, badge colour, and which surface opens (sheet for uiux/website, modal for video/vector).
 

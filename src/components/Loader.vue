@@ -31,32 +31,10 @@
       <div class="corner corner-bl"></div>
       <div class="corner corner-br"></div>
 
-      <div class="hud hud-tl">
-        <span class="hud-dot"></span>
-        <span class="hud-label">SYS.ONLINE</span>
-      </div>
-      <div class="hud hud-tr">
-        <span class="hud-label">v4.0.1</span>
-      </div>
-      <div class="hud hud-bl">
-        <span class="hud-label">JRLA // PORTFOLIO</span>
-      </div>
-      <div class="hud hud-br">
-        <span class="hud-label">LAT 14.5995 · LON 120.9842</span>
-      </div>
-
-      <div class="boot">
-        <div class="boot-row"><span class="boot-tag">&gt;</span> INIT KERNEL ......... <span class="boot-ok">OK</span></div>
-        <div class="boot-row"><span class="boot-tag">&gt;</span> MOUNT ASSETS ........ <span class="boot-ok">OK</span></div>
-        <div class="boot-row"><span class="boot-tag">&gt;</span> RENDER PIPELINE ..... <span class="boot-ok">OK</span></div>
-        <div class="boot-row"><span class="boot-tag">&gt;</span> READY<span class="caret">_</span></div>
-      </div>
-
       <div class="progress">
         <div class="progress-track">
           <div class="progress-fill"></div>
         </div>
-        <div class="progress-label">LOADING <span class="progress-pct">100%</span></div>
       </div>
 
       <div class="loader-stage">
@@ -306,76 +284,13 @@
   .corner-bl { bottom: 32px; left: 32px;  border-bottom: 3px solid var(--corner-color); border-left: 3px solid var(--corner-color); }
   .corner-br { bottom: 32px; right: 32px; border-bottom: 3px solid var(--corner-color); border-right: 3px solid var(--corner-color); }
 
-  .hud {
-    position: absolute;
-    font-family: var(--font-Mono);
-    font-size: 10px;
-    letter-spacing: 0.22em;
-    color: var(--corner-color);
-    opacity: 0;
-    animation: hudIn calc(var(--boot-tempo, 1) * 0.4s) var(--ease-out) both;
-    animation-delay: calc(var(--boot-tempo, 1) * 0.3s);
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    text-transform: uppercase;
-  }
-  .hud-tl { top: 92px; left: 92px; }
-  .hud-tr { top: 92px; right: 92px; }
-  .hud-bl { bottom: 92px; left: 92px; }
-  .hud-br { bottom: 92px; right: 92px; }
-  .hud-dot {
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: var(--corner-color);
-    animation: blink 1.2s ease-in-out infinite;
-  }
-
-  .boot {
-    position: absolute;
-    left: 92px;
-    bottom: 140px;
-    font-family: var(--font-Mono);
-    font-size: 11px;
-    color: var(--corner-color);
-    line-height: 1.7;
-    letter-spacing: 0.06em;
-  }
-  .boot-row {
-    opacity: 0;
-    animation: bootRow calc(var(--boot-tempo, 1) * 0.28s) var(--ease-out) both;
-  }
-  .boot-row:nth-child(1) { animation-delay: calc(var(--boot-tempo, 1) * 0.25s); }
-  .boot-row:nth-child(2) { animation-delay: calc(var(--boot-tempo, 1) * 0.45s); }
-  .boot-row:nth-child(3) { animation-delay: calc(var(--boot-tempo, 1) * 0.65s); }
-  .boot-row:nth-child(4) { animation-delay: calc(var(--boot-tempo, 1) * 0.85s); }
-  .boot-tag { opacity: 0.6; margin-right: 6px; }
-  .boot-ok {
-    background: var(--corner-color);
-    color: var(--bg-contrast, var(--color-dark));
-    padding: 1px 6px;
-    margin-left: 6px;
-    font-weight: 700;
-  }
-  /* Ink on Filament Yellow, paper on Signal Red. */
-  .loader-overlay.is-dark .boot-ok { color: var(--color-dark); }
-  .loader-overlay.is-light .boot-ok { color: var(--color-light); }
-  .caret {
-    display: inline-block;
-    animation: blink 0.9s steps(2) infinite;
-    margin-left: 2px;
-  }
-
   .progress {
     position: absolute;
-    right: 92px;
+    left: 0;
+    right: 0;
+    margin-inline: auto;
     bottom: 140px;
     width: 260px;
-    font-family: var(--font-Mono);
-    font-size: 10px;
-    color: var(--corner-color);
-    letter-spacing: 0.18em;
     opacity: 0;
     animation: hudIn calc(var(--boot-tempo, 1) * 0.4s) var(--ease-out) both;
     animation-delay: calc(var(--boot-tempo, 1) * 0.3s);
@@ -385,7 +300,6 @@
     height: 4px;
     background: color-mix(in srgb, var(--corner-color) 18%, transparent);
     overflow: hidden;
-    margin-bottom: 8px;
   }
   /* Scaled from the left rather than animating width. */
   .progress-fill {
@@ -397,14 +311,6 @@
     animation: progFill calc(var(--boot-tempo, 1) * 0.9s) var(--ease-out) forwards;
     animation-delay: calc(var(--boot-tempo, 1) * 0.25s);
   }
-  .progress-label {
-    display: flex;
-    justify-content: space-between;
-  }
-  .progress-pct::after {
-    content: '';
-  }
-
   .loader-stage {
     position: relative;
     width: min(40vw, 280px);
@@ -511,14 +417,6 @@
     0% { opacity: 0; transform: translateY(-4px); }
     100% { opacity: 1; transform: translateY(0); }
   }
-  @keyframes blink {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.2; }
-  }
-  @keyframes bootRow {
-    0% { opacity: 0; transform: translateX(-8px); }
-    100% { opacity: 1; transform: translateX(0); }
-  }
   @keyframes progFill {
     0% { transform: scaleX(0); }
     60% { transform: scaleX(0.78); }
@@ -553,31 +451,11 @@
     .corner-bl { bottom: 16px; left: 16px; }
     .corner-br { bottom: 16px; right: 16px; }
 
-    .hud {
-      font-size: 9px;
-      letter-spacing: 0.16em;
-      gap: 6px;
-    }
-    .hud-tl { top: 60px; left: 20px; }
-    .hud-tr { top: 60px; right: 20px; }
-    .hud-bl,
-    .hud-br { display: none; }
-
-    .boot {
-      left: 64px;
-      right: 64px;
-      bottom: 120px;
-      font-size: 10px;
-      line-height: 1.5;
-    }
-    .boot-row:nth-child(3) { display: none; }
-
     .progress {
       left: 64px;
       right: 64px;
       bottom: 70px;
       width: auto;
-      font-size: 9px;
     }
 
     .bg-grid {
@@ -586,7 +464,7 @@
 
     /* Leave .pulse-ring's size alone: a smaller box caps the scaled pulse. */
 
-    /* Four shards, re-scattered clear of the logo, boot log and progress bar. */
+    /* Four shards, re-scattered clear of the logo and progress bar. */
     .shard-1 { top: 18%; left: 9%; }
     .shard-2 { top: 34%; right: 11%; width: 13px; height: 13px; }
     .shard-3 { top: 58%; left: 6%; }
@@ -596,11 +474,6 @@
     .shard-6,
     .shard-7,
     .shard-8 { display: none; }
-  }
-
-  @media (max-width: 380px) {
-    .boot { display: none; }
-    .hud-tr { display: none; }
   }
 
   /* No reduced-motion block: the overlay never mounts under reduced motion. */

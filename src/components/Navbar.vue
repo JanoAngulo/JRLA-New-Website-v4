@@ -1,11 +1,11 @@
 <template>
   <nav id="mainNavbar" aria-label="Sections" class="fixed top-0 left-0 w-full select-none dark:bg-dark/95 bg-light/95 backdrop-blur-md border-b border-black/10 dark:border-white/10" style="z-index: var(--z-nav);">
-    <div class="flex items-center justify-between gap-2 px-3 sm:px-6 lg:px-10 h-14">
+    <div class="flex items-center justify-between gap-2 max-[359px]:gap-0 px-3 max-[359px]:px-1 sm:px-6 lg:px-10 h-14">
       <!-- Brand monogram → home -->
       <button
         @click="goTo(0)"
         aria-label="Home"
-        class="flex items-center gap-2 group cursor-pointer min-h-11 sm:min-h-0 active:scale-95 transition-transform duration-150">
+        class="flex items-center gap-2 group cursor-pointer min-h-11 min-w-11 max-[359px]:min-w-8 active:scale-95 transition-transform duration-150">
         <svg class="h-6 w-auto transition-[transform,scale,fill] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover-fine:group-hover:scale-110 dark:fill-dark-primary fill-light-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 745.03 831.62">
           <g>
             <polygon points="347.69 0 347.69 831.62 322.85 817.28 298.02 802.93 273.18 788.6 248.35 774.25 223.52 759.91 198.68 745.57 173.84 731.25 149.02 716.9 124.17 702.59 99.34 688.23 74.5 673.89 49.67 659.55 24.86 645.23 0 630.88 0 401.47 24.84 415.81 49.67 430.15 49.67 602.2 74.53 616.55 99.34 630.88 124.17 645.23 149.02 659.55 173.84 673.91 223.52 702.59 248.35 716.92 273.18 731.25 298.02 745.59 298.02 28.68 322.85 14.34 347.69 0"></polygon>
@@ -18,24 +18,24 @@
       </button>
 
       <!-- Section index -->
-      <div class="flex items-center gap-0.5 sm:gap-3">
+      <div class="flex items-center gap-0.5 max-[359px]:gap-0 sm:gap-3">
         <button
           v-for="item in items"
           :key="item.idx"
           @click="goTo(item.idx)"
           :aria-current="activeSlide === item.idx ? 'page' : undefined"
           :class="[
-            'group relative flex items-center justify-center gap-1.5 px-2 sm:px-3 min-h-11 min-w-11 sm:min-h-0 sm:min-w-0 text-[11px] sm:text-xs tracking-[0.2em] uppercase font-Mono transition-[color,transform,scale] duration-300 cursor-pointer active:scale-95',
+            'group relative flex items-center justify-center gap-1.5 px-2 sm:px-3 min-h-11 min-w-11 text-[11px] sm:text-xs tracking-[0.2em] uppercase font-Mono transition-[color,transform,scale] duration-300 cursor-pointer active:scale-95',
             activeSlide === item.idx
               ? 'font-medium dark:text-dark-primary text-light-primary'
               : 'opacity-75 hover:opacity-100 dark:text-light text-dark'
           ]">
           <span class="tabular-nums opacity-85 transition-transform duration-300 hover-fine:group-hover:-translate-y-px">0{{ item.idx + 1 }}</span>
-          <span class="hidden sm:inline">{{ item.label }}</span>
-          <!-- Below sm only the number shows; this keeps the accessible name "01 Home", which starts with what is visible. -->
-          <span class="sr-only sm:hidden">{{ item.label }}</span>
+          <span class="hidden md:inline">{{ item.label }}</span>
+          <!-- Below md only the number shows; this keeps the accessible name "01 Home", which starts with what is visible. -->
+          <span class="sr-only md:hidden">{{ item.label }}</span>
           <span
-            class="absolute bottom-2 sm:-bottom-0.5 left-2 right-2 sm:left-3 sm:right-3 h-0.5 transition-transform duration-300 origin-left dark:bg-dark-primary bg-light-primary"
+            class="absolute bottom-2 left-2 right-2 sm:left-3 sm:right-3 h-0.5 transition-transform duration-300 origin-left dark:bg-dark-primary bg-light-primary"
             :class="activeSlide === item.idx ? 'scale-x-100' : 'scale-x-0 opacity-60 hover-fine:group-hover:scale-x-100'"></span>
         </button>
       </div>
@@ -45,7 +45,7 @@
         @click="cycleTheme"
         :aria-label="themeButtonLabel"
         :title="themeButtonLabel"
-        class="group grid place-content-center min-w-11 min-h-11 sm:min-w-0 sm:min-h-0 sm:w-8 sm:h-8 rounded-full border border-black/50 dark:border-white/40 hover:dark:border-dark-primary hover:border-light-primary transition-[color,border-color,transform,scale] duration-300 cursor-pointer hover-fine:hover:scale-105 active:scale-90">
+        class="group grid place-content-center shrink-0 w-11 h-11 rounded-full border border-black/50 dark:border-white/40 hover:dark:border-dark-primary hover:border-light-primary transition-[color,border-color,transform,scale] duration-300 cursor-pointer hover-fine:hover:scale-105 active:scale-90">
         <span
           class="grid transition-transform duration-250 ease-out"
           :style="{ transform: `rotate(${themeSpin * 360}deg)` }">

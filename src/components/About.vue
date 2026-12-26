@@ -10,7 +10,6 @@
             <span class="live-dot"></span>
             Portrait
           </span>
-          <span class="opacity-90">JR / Angulo</span>
         </div>
 
         <div class="portrait-plate group absolute inset-x-4 inset-y-12 md:inset-x-8 md:inset-y-18 lg:inset-x-10 lg:inset-y-20 overflow-hidden z-2" data-reveal="draw" data-reveal-at="0.06">
@@ -36,10 +35,10 @@
       <section data-pan-scroll class="about-right relative dark:bg-dark bg-light dark:text-light text-dark md:overflow-y-auto" data-reveal="slide" data-reveal-x="3" data-reveal-at="0.06">
         <div class="dot-grid bg-size-[22px_22px]" aria-hidden="true"></div>
 
-        <div class="relative flex flex-col md:justify-between p-6 md:p-10 lg:p-14 gap-6 md:h-full min-w-0">
+        <div class="relative flex flex-col md:justify-between p-6 md:p-10 lg:p-14 lg:px-17 gap-6 md:h-full min-w-0">
           <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-4 font-Mono text-[10px] tracking-[0.3em] uppercase" data-reveal="fade" data-reveal-at="0.06" data-reveal-o="0.7">
             <span>04 / Biography</span>
-            <span class="hidden sm:inline">Issue / 2026</span>
+            <span class="hidden sm:inline">Issue / {{ issueYear }}</span>
           </div>
 
           <div class="space-y-5">
@@ -50,27 +49,27 @@
             </h2>
             <div class="hairline rule-draw" data-reveal="draw" data-reveal-at="0.24"></div>
             <p class="font-Gilroy text-[0.95rem] md:text-lg leading-relaxed opacity-90 max-w-2xl text-pretty">
-              <span class="inline-block" data-reveal="fade" data-reveal-at="0.14">I'm Jano, a UI/UX designer and front-end developer from Bulacan </span><span class="inline-block" data-reveal="fade" data-reveal-at="0.18">with <span class="dark:text-dark-primary text-light-primary font-Gilroy-extra-bold">4+ years</span> making things for screens </span><span class="inline-block" data-reveal="fade" data-reveal-at="0.22">that feel <em class="not-italic dark:text-dark-primary text-light-primary font-Gilroy-extra-bold">considered</em>.</span>
+              <span data-reveal="fade" data-reveal-at="0.14">I'm Jano, a UI/UX designer and front-end developer from Bulacan</span> <span data-reveal="fade" data-reveal-at="0.18">with <span class="dark:text-dark-primary text-light-primary font-Gilroy-extra-bold">4+ years</span> making things for screens</span> <span data-reveal="fade" data-reveal-at="0.22">that feel <em class="not-italic dark:text-dark-primary text-light-primary font-Gilroy-extra-bold">considered</em>.</span>
             </p>
           </div>
 
-          <div class="grid grid-cols-2 items-start gap-x-5 gap-y-4 max-[380px]:gap-2 border-y border-current/12 py-4 md:flex md:flex-wrap md:items-center md:gap-4 md:border-0">
-            <div class="flex flex-col gap-1 min-w-0 md:min-w-[70px]" data-reveal="fade" data-reveal-at="0.1">
+          <div class="grid grid-cols-2 items-start gap-x-5 gap-y-4 max-[380px]:gap-2 border-y border-current/12 py-4 md:flex md:items-center md:gap-3 md:border-0">
+            <div class="flex flex-col gap-1 min-w-0 md:min-w-0" data-reveal="fade" data-reveal-at="0.1">
               <p class="font-Gilroy-extra-bold text-[1.6rem] md:text-[clamp(1.6rem,2.4vw,2.25rem)] max-[380px]:text-[1.2rem] leading-none tracking-[-0.02em] text-light-primary dark:text-dark-primary">{{ stats.years }}<span class="text-[0.7em] ml-0.5">+</span></p>
               <p class="font-Mono text-[0.58rem] md:text-[0.6rem] tracking-[0.22em] md:tracking-[0.28em] uppercase opacity-65">Years exp.</p>
             </div>
             <div class="hidden md:block w-px h-7 bg-current opacity-[0.18]"></div>
-            <div class="flex flex-col gap-1 min-w-0 md:min-w-[70px]" data-reveal="fade" data-reveal-at="0.14">
-              <p class="font-Gilroy-extra-bold text-[1.6rem] md:text-[clamp(1.6rem,2.4vw,2.25rem)] max-[380px]:text-[1.2rem] leading-none tracking-[-0.02em] text-light-primary dark:text-dark-primary">{{ stats.technologies }}<span class="text-[0.7em] ml-0.5">+</span></p>
+            <div class="flex flex-col gap-1 min-w-0 md:min-w-0" data-reveal="fade" data-reveal-at="0.14">
+              <p class="font-Gilroy-extra-bold text-[1.6rem] md:text-[clamp(1.6rem,2.4vw,2.25rem)] max-[380px]:text-[1.2rem] leading-none tracking-[-0.02em] text-light-primary dark:text-dark-primary">{{ stats.technologies }}</p>
               <p class="font-Mono text-[0.58rem] md:text-[0.6rem] tracking-[0.22em] md:tracking-[0.28em] uppercase opacity-65">Technologies</p>
             </div>
             <div class="hidden md:block w-px h-7 bg-current opacity-[0.18]"></div>
-            <div class="flex flex-col gap-1 min-w-0 md:min-w-[70px]" data-reveal="fade" data-reveal-at="0.18">
-              <p class="font-Gilroy-extra-bold text-[1.6rem] md:text-[clamp(1.6rem,2.4vw,2.25rem)] max-[380px]:text-[1.2rem] leading-none tracking-[-0.02em] text-light-primary dark:text-dark-primary">{{ stats.tools }}<span class="text-[0.7em] ml-0.5">+</span></p>
+            <div class="flex flex-col gap-1 min-w-0 md:min-w-0" data-reveal="fade" data-reveal-at="0.18">
+              <p class="font-Gilroy-extra-bold text-[1.6rem] md:text-[clamp(1.6rem,2.4vw,2.25rem)] max-[380px]:text-[1.2rem] leading-none tracking-[-0.02em] text-light-primary dark:text-dark-primary">{{ stats.tools }}</p>
               <p class="font-Mono text-[0.58rem] md:text-[0.6rem] tracking-[0.22em] md:tracking-[0.28em] uppercase opacity-65">Creative Tools</p>
             </div>
             <div class="hidden md:block w-px h-7 bg-current opacity-[0.18]"></div>
-            <div class="flex flex-col gap-1 min-w-0 md:min-w-[70px]" data-reveal="fade" data-reveal-at="0.22">
+            <div class="flex flex-col gap-1 min-w-0 md:min-w-0" data-reveal="fade" data-reveal-at="0.22">
               <p class="font-Gilroy-extra-bold text-[1.6rem] md:text-[clamp(1.6rem,2.4vw,2.25rem)] max-[380px]:text-[1.2rem] leading-none tracking-[-0.02em] text-light-primary dark:text-dark-primary">{{ stats.disciplines }}</p>
               <p class="font-Mono text-[0.58rem] md:text-[0.6rem] tracking-[0.22em] md:tracking-[0.28em] uppercase opacity-65">Disciplines</p>
             </div>
@@ -87,7 +86,7 @@
             </div>
             <div class="flex flex-col gap-[0.35rem]" data-reveal="fade" data-reveal-at="0.2">
               <p class="font-Mono text-[0.55rem] md:text-[0.625rem] tracking-[0.24em] md:tracking-[0.3em] uppercase opacity-65">Available</p>
-              <p class="font-Gilroy text-[0.85rem] md:text-[0.95rem] tracking-[-0.005em] flex items-center gap-2"><span class="status-dot"></span> 2026 Onwards</p>
+              <p class="font-Gilroy text-[0.85rem] md:text-[0.95rem] tracking-[-0.005em] flex items-center gap-2"><span class="status-dot"></span> For work</p>
             </div>
           </div>
 
@@ -177,6 +176,7 @@
     data() {
       return {
         Resume,
+        issueYear: new Date().getFullYear(),
         // Mirrors the Features toolkit grids; the stat counters count these lists.
         technologies: ['HTML', 'CSS', 'JavaScript', 'Sass', 'Tailwind CSS', 'Bootstrap', 'Vue', 'React', 'Next.js', 'GSAP', 'Laravel', 'WordPress', 'Git', 'Docker'],
         tools: ['Figma', 'Adobe XD', 'Illustrator', 'Photoshop', 'Premiere Pro', 'After Effects', 'Media Encoder', 'Wacom', 'Claude'],
@@ -355,7 +355,7 @@
   }
 
   /* Mobile */
-  @media (max-width: 767px) {
+  @media (max-width: 767px), (max-height: 500px) {
     .about-right {
       overflow: visible !important;
     }

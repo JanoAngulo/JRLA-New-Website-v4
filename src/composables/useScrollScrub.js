@@ -11,7 +11,7 @@ import { gsap } from 'gsap'
 //   data-scrub-min="0.2"  — opacity floor before reveal (default 0)
 //   data-scrub-start="0.92" / data-scrub-end="0.62"
 //                         — per-element reveal band, overriding BAND_* below.
-const MOBILE = '(max-width: 767px)'
+import { STACKED_QUERY as MOBILE } from './useHorizontalScroll'
 
 // Fractions of viewport height: reveal starts at BAND_START, completes at BAND_END.
 const BAND_START = 0.82
