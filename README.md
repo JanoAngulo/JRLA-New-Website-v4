@@ -205,7 +205,7 @@ The code is here to be read. The content is not — swap all of it:
 
 ## Credits
 
-Designed and built by **John Russel L. Angulo** (JRLA) — Bulacan, PH. Available 2026 onwards.
+Designed and built by **John Russel L. Angulo** (JRLA) — Bulacan, PH. Available 2027 onwards.
 
 [Email](mailto:Angulo.johnrussel.l.7814@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jrla1219/) · [Behance](https://www.behance.net/JRLA)
 
